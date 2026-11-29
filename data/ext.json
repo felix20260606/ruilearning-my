@@ -1,5 +1,5 @@
 {
-  "ver": 1795594056806,
+  "ver": 1795938274694,
   "items": {
     "saved|applause": {
       "v": "Applause",
@@ -4149,13 +4149,13 @@
     },
     "sugg|program": {
       "v": {
-        "at": 1795089532066,
-        "n": 8,
-        "s": 24.419,
-        "t": "Malaysia has the MM2H program, Thailand has a retirement visa, and Vietnam has",
-        "v": "KXLd05Wwn-Q"
+        "at": 1795938269694,
+        "n": 5,
+        "s": 0.166,
+        "t": "Actually, applying for the German dual vocational training program starts much",
+        "v": "r73RbL0L3kU"
       },
-      "at": 1795103420457
+      "at": 1795938273843
     },
     "sugg|pronounce": {
       "v": {
@@ -4459,13 +4459,13 @@
     },
     "sugg|system": {
       "v": {
-        "at": 1795103422872,
+        "at": 1795938269694,
         "n": 3,
-        "s": 557.43,
-        "t": "So the Panic Monster starts losing his mind, and a few seconds later, the whole system's in mayhem.",
-        "v": "arj7oStGLkU"
+        "s": 8.433,
+        "t": "dual system is",
+        "v": "r73RbL0L3kU"
       },
-      "at": 1795103426916
+      "at": 1795938273843
     },
     "sugg|thailand": {
       "v": {
@@ -4539,13 +4539,13 @@
     },
     "sugg|train": {
       "v": {
-        "at": 1795594051546,
-        "n": 23,
-        "s": 299.205,
-        "t": "been claiming that our model companies trained AI models on par with GPT and",
-        "v": "av3oi6AbHkc"
+        "at": 1795938269694,
+        "n": 4,
+        "s": 0.166,
+        "t": "Actually, applying for the German dual vocational training program starts much",
+        "v": "r73RbL0L3kU"
       },
-      "at": 1795594055688
+      "at": 1795938273843
     },
     "sugg|unlike": {
       "v": {
@@ -5933,13 +5933,13 @@
     },
     "sugg|advance": {
       "v": {
-        "at": 1795334927669,
-        "n": 7,
-        "s": 294.54,
-        "t": "MS: Yeah, that is when the person or the group needs advance listening.",
-        "v": "BV1ySWD65EeK"
+        "at": 1795938269694,
+        "n": 3,
+        "s": 35.4,
+        "t": "or even a year and a half in advance,",
+        "v": "r73RbL0L3kU"
       },
-      "at": 1795334931824
+      "at": 1795938273843
     },
     "sugg|client": {
       "v": {
@@ -7953,6 +7953,116 @@
         "v": "av3oi6AbHkc"
       },
       "at": 1795594055688
+    },
+    "sugg|apply": {
+      "v": {
+        "at": 1795938269694,
+        "n": 7,
+        "s": 0.166,
+        "t": "Actually, applying for the German dual vocational training program starts much",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
+    },
+    "sugg|dual": {
+      "v": {
+        "at": 1795938269694,
+        "n": 5,
+        "s": 0.166,
+        "t": "Actually, applying for the German dual vocational training program starts much",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
+    },
+    "sugg|fill": {
+      "v": {
+        "at": 1795938269694,
+        "n": 4,
+        "s": 83.633,
+        "t": "popular industry positions are filled on a first-come, first-served basis. If",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
+    },
+    "sugg|industry": {
+      "v": {
+        "at": 1795938269694,
+        "n": 4,
+        "s": 83.633,
+        "t": "popular industry positions are filled on a first-come, first-served basis. If",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
+    },
+    "sugg|likely": {
+      "v": {
+        "at": 1795938269694,
+        "n": 3,
+        "s": 54.233,
+        "t": "know their likely future after graduation a year in advance.",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
+    },
+    "sugg|offer": {
+      "v": {
+        "at": 1795938269694,
+        "n": 3,
+        "s": 101.1,
+        "t": "more flexible in their procedures, offering more opportunities to stay on the job",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
+    },
+    "sugg|often": {
+      "v": {
+        "at": 1795938269694,
+        "n": 3,
+        "s": 33.866,
+        "t": "Positions are often released a year",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
+    },
+    "sugg|period": {
+      "v": {
+        "at": 1795938269694,
+        "n": 3,
+        "s": 81.1,
+        "t": "golden periods for applying for Azubi positions the following year.",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
+    },
+    "sugg|position": {
+      "v": {
+        "at": 1795938269694,
+        "n": 9,
+        "s": 33.866,
+        "t": "Positions are often released a year",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
+    },
+    "sugg|professional": {
+      "v": {
+        "at": 1795938269694,
+        "n": 3,
+        "s": 141.566,
+        "t": "slightly more popular professional positions,",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
+    },
+    "sugg|recruit": {
+      "v": {
+        "at": 1795938269694,
+        "n": 4,
+        "s": 4.833,
+        "t": "companies have already finished recruiting. So",
+        "v": "r73RbL0L3kU"
+      },
+      "at": 1795938273843
     }
   }
 }
