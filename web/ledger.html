@@ -1,0 +1,239 @@
+<!doctype html><html lang="zh-CN"><head>
+<link rel="icon" href="/icon.svg?v=c523a8a0" type="image/svg+xml"><link rel="icon" href="/favicon.ico?v=c615e9d4" sizes="48x48"><link rel="apple-touch-icon" href="/icon-192.png?v=aa949b6f">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>旅行记账</title>
+<meta name="theme-color" content="#1d1e21">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<!-- 🧾 旅行记账（模板）：ledger.html?t=<账本> + 数据 ledger/<账本>.json（第一次记的账、人、汇率）
+     在网站里（旅游中心的 iframe）：改动用外面页面的 CLOUD.chan("ledger") 存到后台 /api/mine?k=ledger（按家人分开、换设备也在），
+       每条改动的 id 是「账本:it:条目id」或「账本:meta」；值是整条记录，删掉的写 {gone:1}（不用删除记号：删除记号 60 天后过期，过期后 json 里的原始条目会冒出来）
+     单独打开：只存这台设备的 localStorage（trip:ledger:<账本>）
+     算账：每笔按「谁付的」记进他付的钱，再按「算谁的」（for，默认所有人）平分成每个人该出的钱；付的 − 该出的 = 多付（正）/ 少付（负），
+       再把少付的人配给多付的人，得出「谁转给谁多少」。外币按页面上的汇率折成人民币 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ui-ink);background:var(--ui-bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px 70px}
+.hero{position:relative;color:#fff;padding:34px 18px 26px;text-align:center;background:linear-gradient(150deg,#4b2370 0%,#33204a 48%,#222128 100%)}
+.hero .k{font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.9;font-weight:700}
+.hero h1{font-size:26px;margin:6px 0 4px;font-weight:900}
+.hero .sub{font-size:13px;opacity:.92}
+.hero a{color:#e7d4fb;font-size:12.5px;font-weight:700;text-decoration:underline;display:inline-block;margin-top:8px}
+.card{background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:var(--ui-radius);padding:16px;margin:14px 0}
+.settle{text-align:center}
+.settle .big{font-size:15px;font-weight:700;color:var(--ui-ink-2)}
+.settle .big b{display:block;font-size:34px;font-weight:900;color:var(--ui-pur-text);margin:2px 0 0;letter-spacing:-.01em}
+.settle .even{font-size:20px;font-weight:900;color:var(--ui-green)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px;text-align:left}
+.stats div{background:var(--ui-surface-2);border:1px solid var(--ui-line);border-radius:12px;padding:9px 12px;font-size:12.5px;color:var(--ui-muted)}
+.stats b{display:block;font-size:17px;color:var(--ui-ink);font-weight:800}
+.stats small{display:block;font-size:11.5px}
+.rate{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin-top:14px;font-size:12.5px;color:var(--ui-muted)}
+.rate input{width:90px;background:var(--ui-surface-2);border:1px solid var(--ui-line-2);border-radius:8px;color:var(--ui-ink);font:inherit;font-size:13px;padding:4px 8px;text-align:center}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.tools .ui-btn{min-height:36px;font-size:13px;padding:0 14px}
+.day{margin-top:18px}
+.dh{display:flex;align-items:baseline;gap:10px;font-weight:900;font-size:15px;margin:0 2px 6px}
+.dh small{font-weight:600;font-size:12px;color:var(--ui-muted)}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:12px;padding:10px 13px;margin:6px 0;cursor:pointer;transition:.12s}
+.row:hover{border-color:var(--ui-line-2);background:var(--ui-surface-2)}
+.row .w{font-size:14px;font-weight:700;min-width:0}
+.row .w small{display:block;font-weight:500;font-size:11.5px;color:var(--ui-muted)}
+.row .m{text-align:right;font-weight:800;font-size:14.5px;white-space:nowrap}
+.row .m small{display:block;font-weight:500;font-size:11.5px;color:var(--ui-muted)}
+.who{display:inline-block;font-size:11px;font-weight:800;border-radius:999px;padding:1px 8px;margin-right:6px;vertical-align:1px;background:var(--ui-surface-3);color:var(--ui-ink-2)}
+.who.p0{background:rgba(156,63,208,.25);color:var(--ui-pur-text)}
+.who.p1{background:rgba(111,211,255,.15);color:var(--ui-blue)}
+.only{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:1px 8px;margin-left:6px;background:rgba(255,184,107,.14);color:var(--ui-orange)}
+.form{display:none}
+.form.on{display:block}
+.form h3{font-size:15px;font-weight:900;margin-bottom:10px}
+.fl{display:grid;grid-template-columns:72px 1fr;gap:10px;align-items:center;margin:9px 0;font-size:13px;color:var(--ui-muted)}
+.fl input[type=text],.fl input[type=number],.fl input[type=date]{width:100%;background:var(--ui-surface-2);border:1px solid var(--ui-line-2);border-radius:8px;color:var(--ui-ink);font:inherit;font-size:14px;padding:7px 10px}
+.fl .chips{display:flex;flex-wrap:wrap;gap:6px}
+.amt{display:flex;gap:8px;align-items:center}
+.amt input{flex:1}
+.fbtn{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.fbtn .del{margin-left:auto;color:var(--ui-red)}
+.note{font-size:12px;color:var(--ui-muted);line-height:1.7;margin-top:18px}
+.err{color:var(--ui-red);text-align:center;padding:30px 0}
+@media (min-width:1024px){.wrap{max-width:980px}.hero h1{font-size:32px}}
+</style><link rel="stylesheet" href="theme.css">
+</head><body>
+<div class="hero"><div class="k">Trip Ledger</div><h1 id="h1">🧾 旅行记账</h1><div class="sub" id="sub"></div><a id="back" href="#" hidden>← 回到行程攻略</a></div>
+<div class="wrap" id="app"><p class="err">正在加载…</p></div>
+<script>
+(function () {
+  "use strict";
+  var P = null;
+  try { if (window.parent && window.parent !== window && window.parent.U && window.parent.CLOUD) P = window.parent; } catch (e) {}
+  var C = P ? P.CLOUD.chan("ledger") : null;
+  var T = (new URLSearchParams(location.search).get("t") || "lk2611").replace(/[^a-z0-9-]/g, "") || "lk2611";
+  var LK = "trip:ledger:" + T, D = null, CH = {}, EDIT = null, FORM = null;
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function lg() { try { return JSON.parse(localStorage.getItem(LK) || "{}") || {}; } catch (e) { return {}; } }
+  function ls() { try { localStorage.setItem(LK, JSON.stringify(CH)); } catch (e) {} }
+  function tip(t) { if (P && P.U.tip) P.U.tip(t); }
+  function money(n) { return (Math.round(n * 100) / 100).toLocaleString("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function num(n) { return (Math.round(n * 100) / 100).toLocaleString("zh-CN", { maximumFractionDigits: 2 }); }
+  var WD = "日一二三四五六";
+  function dayName(d) { var t = new Date(d + "T00:00:00Z"); return isNaN(t) ? d : (t.getUTCMonth() + 1) + "/" + t.getUTCDate() + " 周" + WD[t.getUTCDay()]; }
+
+  /* 数据：json 里的原始条目 + 改动（本机 / 后台） */
+  function meta() { var m = CH.meta && CH.meta.v || {}; return { rate: +m.rate || D.rate, rateDate: m.rateDate || D.rateDate, rateSrc: "rateSrc" in m ? m.rateSrc : D.rateSrc || "" }; }
+  function items() {
+    var out = [], seen = {};
+    D.items.forEach(function (x) { var c = CH["it:" + x.id]; seen[x.id] = 1; var v = c ? c.v : x; if (v && !v.gone) out.push(Object.assign({}, v, { id: x.id })); });
+    Object.keys(CH).forEach(function (k) { if (k.indexOf("it:") !== 0) return; var id = k.slice(3); if (seen[id]) return; var v = CH[k].v; if (v && !v.gone) out.push(Object.assign({}, v, { id: id })); });
+    return out;
+  }
+  function setCh(id, v) { var at = Date.now(); CH[id] = { v: v, at: at }; ls(); if (C) C.put(T + ":" + id, v, at); render(); }
+  function cny(x, rate) { return x.cur === "CNY" ? +x.amt : +x.amt * rate; }
+
+  /* 算账 */
+  function calc() {
+    var r = meta().rate, ppl = D.people, paid = {}, owe = {}, tot = 0, only = 0;
+    ppl.forEach(function (p) { paid[p] = 0; owe[p] = 0; });
+    items().forEach(function (x) {
+      var y = cny(x, r), f = (x["for"] && x["for"].length ? x["for"] : ppl).filter(function (p) { return p in owe; }); if (!f.length) f = ppl;
+      if (x.who in paid) paid[x.who] += y; tot += y; if (f.length < ppl.length) only += y;
+      f.forEach(function (p) { owe[p] += y / f.length; });
+    });
+    var net = {}; ppl.forEach(function (p) { net[p] = paid[p] - owe[p]; });
+    var debt = ppl.filter(function (p) { return net[p] < -0.005; }).map(function (p) { return [p, -net[p]]; }), cred = ppl.filter(function (p) { return net[p] > 0.005; }).map(function (p) { return [p, net[p]]; }), tr = [];
+    var i = 0, j = 0; while (i < debt.length && j < cred.length) { var a = Math.min(debt[i][1], cred[j][1]); tr.push([debt[i][0], cred[j][0], a]); debt[i][1] -= a; cred[j][1] -= a; if (debt[i][1] < 0.005) i++; if (cred[j][1] < 0.005) j++; }
+    return { paid: paid, owe: owe, net: net, tot: tot, only: only, tr: tr, rate: r };
+  }
+
+  function render() {
+    var m = meta(), k = calc(), ppl = D.people, L = items(), sym = D.sym || D.fx, h = "";
+    h += '<div class="card settle">';
+    if (k.tr.length) h += k.tr.map(function (t) { return '<div class="big">' + esc(t[0]) + ' 转给 ' + esc(t[1]) + '<b>¥' + money(t[2]) + '</b></div>'; }).join("");
+    else h += '<div class="even">✅ 两清，谁也不欠谁</div>';
+    h += '<div class="stats"><div>一共花了<b>¥' + money(k.tot) + '</b>' + (k.only > 0.005 ? '<small>其中 ¥' + money(k.only) + ' 不平摊</small>' : '') + '</div>';
+    ppl.forEach(function (p) { h += '<div>' + esc(p) + ' 付了<b>¥' + money(k.paid[p]) + '</b><small>该出 ¥' + money(k.owe[p]) + '</small></div>'; });
+    h += '</div><div class="rate">1 ' + esc(sym) + ' = ¥<input id="rate" type="number" step="0.0001" min="0" value="' + m.rate + '"><span>' + esc(m.rateDate || "") + (m.rateSrc ? " · " + esc(m.rateSrc) : "") + '</span><button class="ui-chip" id="fx">↻ 用最新汇率</button></div></div>';
+    h += '<div class="tools"><button class="ui-btn pri" id="add">＋ 记一笔</button><button class="ui-btn" id="copy">📋 复制账单</button><button class="ui-btn" id="csv">⬇️ 导出表格</button></div>';
+    h += '<div class="card form" id="form"></div>';
+    var byDay = {}; L.forEach(function (x) { (byDay[x.day] = byDay[x.day] || []).push(x); });
+    Object.keys(byDay).sort().reverse().forEach(function (d) {
+      var s = byDay[d].reduce(function (a, x) { return a + cny(x, k.rate); }, 0);
+      h += '<div class="day"><div class="dh">' + esc(dayName(d)) + '<small>' + byDay[d].length + ' 笔 · ¥' + money(s) + '</small></div>';
+      byDay[d].forEach(function (x) {
+        var pi = ppl.indexOf(x.who), f = x["for"] && x["for"].length && x["for"].length < ppl.length ? x["for"] : null;
+        h += '<div class="row" data-id="' + esc(x.id) + '"><div class="w"><span class="who p' + (pi < 0 ? 9 : pi) + '">' + esc(x.who) + '</span>' + esc(x.what) + (f ? '<span class="only">只算' + esc(f.join("、")) + '</span>' : '') + (x.note ? '<small>' + esc(x.note) + '</small>' : '') + '</div>' +
+          '<div class="m">' + (x.cur === "CNY" ? "¥" + num(x.amt) : esc(sym) + " " + num(x.amt) + '<small>≈ ¥' + money(cny(x, k.rate)) + '</small>') + '</div></div>';
+      });
+      h += '</div>';
+    });
+    if (!L.length) h += '<p class="note">还没有记账，点「＋ 记一笔」。</p>';
+    h += '<p class="note">点任意一笔可以改、删。外币按上面的汇率折成人民币；改汇率后结算马上重算。' + (C ? "改动会同步到后台，换设备也在。" : "单独打开这个页面时只存在这台设备上；从网站的旅游中心打开才会同步。") + '</p>';
+    $("app").innerHTML = h;
+    if (EDIT !== null) openForm(EDIT);
+  }
+
+  function openForm(id) {
+    EDIT = id; var ppl = D.people, x = id ? items().filter(function (y) { return y.id === id; })[0] : null;
+    if (id && !x) { EDIT = null; return; }
+    FORM = x ? JSON.parse(JSON.stringify(x)) : { day: (D.days && D.days[D.days.length - 1]) || "", what: "", who: ppl[0], amt: "", cur: D.fx || "CNY", note: "" };
+    var f = $("form"), sym = D.sym || D.fx, fo = FORM["for"] && FORM["for"].length < ppl.length ? FORM["for"][0] : "";
+    f.innerHTML = '<h3>' + (x ? "改这一笔" : "记一笔") + '</h3>' +
+      '<div class="fl">日期<input type="date" id="f-day" value="' + esc(FORM.day) + '"></div>' +
+      '<div class="fl">花在哪<input type="text" id="f-what" placeholder="午饭、打车、门票…" value="' + esc(FORM.what) + '"></div>' +
+      '<div class="fl">谁付的<div class="chips" id="f-who">' + ppl.map(function (p) { return '<button class="ui-chip' + (p === FORM.who ? " on" : "") + '" data-v="' + esc(p) + '">' + esc(p) + '</button>'; }).join("") + '</div></div>' +
+      '<div class="fl">金额<div class="amt"><input type="number" id="f-amt" step="0.01" min="0" inputmode="decimal" value="' + esc(FORM.amt) + '"><span class="ui-seg" id="f-cur"><button data-v="' + esc(D.fx) + '"' + (FORM.cur !== "CNY" ? ' class="on"' : "") + '>' + esc(sym) + '</button><button data-v="CNY"' + (FORM.cur === "CNY" ? ' class="on"' : "") + '>¥</button></span></div></div>' +
+      '<div class="fl">算谁的<div class="chips" id="f-for"><button class="ui-chip' + (!fo ? " on" : "") + '" data-v="">' + ppl.length + ' 人平摊</button>' + ppl.map(function (p) { return '<button class="ui-chip' + (fo === p ? " on" : "") + '" data-v="' + esc(p) + '">只算' + esc(p) + '</button>'; }).join("") + '</div></div>' +
+      '<div class="fl">备注<input type="text" id="f-note" placeholder="可以不填" value="' + esc(FORM.note || "") + '"></div>' +
+      '<div class="fbtn"><button class="ui-btn pri" id="f-ok">保存</button><button class="ui-btn" id="f-no">取消</button>' + (x ? '<button class="ui-btn del" id="f-del">删除</button>' : "") + '</div>';
+    f.classList.add("on"); f.scrollIntoView({ block: "nearest" });
+    if (!x) $("f-what").focus();
+  }
+  function pick(box, v) { box.querySelectorAll("[data-v]").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-v") === v); }); }
+  function save() {
+    var ppl = D.people, amt = +$("f-amt").value, what = $("f-what").value.trim(), day = $("f-day").value;
+    if (!what) { $("f-what").focus(); return; }
+    if (!(amt > 0)) { $("f-amt").focus(); return; }
+    var on = function (id) { var b = $(id).querySelector(".on"); return b ? b.getAttribute("data-v") : ""; };
+    var v = { day: day || FORM.day, what: what, who: on("f-who") || ppl[0], amt: Math.round(amt * 100) / 100, cur: on("f-cur") || "CNY" }, fo = on("f-for"), note = $("f-note").value.trim();
+    if (fo) v["for"] = [fo]; if (note) v.note = note;
+    var was = !!EDIT, id = EDIT || ("n" + Date.now().toString(36));
+    EDIT = null; setCh("it:" + id, v); tip(was ? "改好了" : "记好了");
+  }
+  async function del() {
+    var ok = P && P.U.ask ? await P.U.ask("删掉这一笔？", { ok: "删除", danger: true }) : true;
+    if (!ok) return; var id = EDIT; EDIT = null; setCh("it:" + id, { gone: 1 }); tip("删掉了");
+  }
+  function text() {
+    var k = calc(), m = meta(), sym = D.sym || D.fx, L = items(), out = [D.title + "（" + D.sub + "）", "汇率 1 " + sym + " = ¥" + m.rate + (m.rateDate ? "（" + m.rateDate + "）" : ""), ""];
+    var byDay = {}; L.forEach(function (x) { (byDay[x.day] = byDay[x.day] || []).push(x); });
+    Object.keys(byDay).sort().forEach(function (d) {
+      out.push(dayName(d));
+      byDay[d].forEach(function (x) { var f = x["for"] && x["for"].length < D.people.length ? "（只算" + x["for"].join("、") + "）" : ""; out.push("  " + x.who + " · " + x.what + f + " · " + (x.cur === "CNY" ? "¥" + num(x.amt) : sym + num(x.amt) + " ≈ ¥" + money(cny(x, k.rate)))); });
+    });
+    out.push("", "一共 ¥" + money(k.tot));
+    D.people.forEach(function (p) { out.push(p + " 付了 ¥" + money(k.paid[p]) + "，该出 ¥" + money(k.owe[p])); });
+    out.push(k.tr.length ? k.tr.map(function (t) { return "👉 " + t[0] + " 转给 " + t[1] + " ¥" + money(t[2]); }).join("\n") : "👉 两清");
+    return out.join("\n");
+  }
+  function csv() {
+    var k = calc(), sym = D.sym || D.fx, q = function (s) { s = String(s == null ? "" : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+    var rows = [["日期", "花在哪", "谁付的", "金额", "币种", "折人民币", "算谁的", "备注"]];
+    items().slice().sort(function (a, b) { return a.day < b.day ? -1 : a.day > b.day ? 1 : 0; }).forEach(function (x) { rows.push([x.day, x.what, x.who, x.amt, x.cur === "CNY" ? "¥" : sym, money(cny(x, k.rate)).replace(/,/g, ""), x["for"] && x["for"].length < D.people.length ? "只算" + x["for"].join("、") : "平摊", x.note || ""]); });
+    var s = rows.map(function (r) { return r.map(q).join(","); }).join("\n"), name = (D.title || "记账").replace(/[\\/:*?"<>|·\s]+/g, "-") + ".csv";
+    if (P && P.U.download) P.U.download(name, s);
+    else { var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + s], { type: "text/csv" })); a.download = name; a.click(); }
+  }
+  async function fx() {
+    var b = $("fx"); b.disabled = true; b.textContent = "查询中…";
+    try {
+      var r = await fetch("https://open.er-api.com/v6/latest/" + encodeURIComponent(D.fx)), j = await r.json(), v = j && j.rates && j.rates.CNY;
+      if (!(v > 0)) throw new Error("no rate");
+      var d = new Date((j.time_last_update_unix || Date.now() / 1000) * 1000 + 8 * 3600e3).toISOString().slice(0, 10);
+      setCh("meta", { rate: Math.round(v * 10000) / 10000, rateDate: d, rateSrc: "ExchangeRate-API（中间价）" }); tip("汇率更新了：1 " + (D.sym || D.fx) + " = ¥" + v);
+    } catch (e) { b.disabled = false; b.textContent = "↻ 查不到，再试一次"; }
+  }
+
+  document.addEventListener("click", function (e) {
+    var t = e.target, c = t.closest ? t : null; if (!c) return;
+    var chip = t.closest("#f-who [data-v], #f-cur [data-v], #f-for [data-v]"); if (chip) { pick(chip.parentNode, chip.getAttribute("data-v")); return; }
+    if (t.closest("#add")) { openForm(""); return; }
+    if (t.closest("#f-ok")) { save(); return; }
+    if (t.closest("#f-no")) { EDIT = null; $("form").classList.remove("on"); return; }
+    if (t.closest("#f-del")) { del(); return; }
+    if (t.closest("#copy")) { var s = text(); if (P && P.U.copy) P.U.copy(s, { ok: "账单复制好了，可以直接发给对方" }); else if (navigator.clipboard) navigator.clipboard.writeText(s); return; }
+    if (t.closest("#csv")) { csv(); return; }
+    if (t.closest("#fx")) { fx(); return; }
+    var row = t.closest(".row"); if (row) openForm(row.getAttribute("data-id"));
+  });
+  document.addEventListener("change", function (e) {
+    if (e.target.id !== "rate") return; var v = +e.target.value;
+    if (v > 0) setCh("meta", { rate: v, rateDate: "手动改的", rateSrc: "" });
+  });
+
+  function sync() {
+    if (!C) return;
+    C.get(0).then(function (all) {
+      var pre = T + ":", up = {}, ch = false;
+      Object.keys(all || {}).forEach(function (key) {
+        if (key.indexOf(pre) !== 0) return; var id = key.slice(pre.length), it = all[key], mine = CH[id];
+        if (!mine || +it.at > +mine.at) { CH[id] = { v: it.del ? { gone: 1 } : it.v, at: +it.at }; ch = true; }
+      });
+      Object.keys(CH).forEach(function (id) { var it = all[pre + id]; if (!it || +CH[id].at > +it.at) up[pre + id] = { v: CH[id].v, at: CH[id].at }; });
+      if (Object.keys(up).length) C.send(up);
+      if (ch) { ls(); render(); }
+    }).catch(function () {});
+  }
+
+  fetch("ledger/" + T + ".json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+    D = d; D.people = D.people && D.people.length ? D.people : ["我"]; D.items = D.items || []; D.fx = D.fx || "CNY";
+    document.title = D.title || "旅行记账"; $("h1").textContent = "🧾 " + (D.title || "旅行记账"); $("sub").textContent = D.sub || "";
+    if (D.back) { var b = $("back"); b.href = D.back; b.hidden = false; }
+    CH = lg(); render(); sync();
+  }).catch(function () { $("app").innerHTML = '<p class="err">找不到这个账本（' + esc(T) + '）</p>'; });
+})();
+</script>
+</body></html>
