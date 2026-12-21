@@ -1,5 +1,5 @@
 {
-  "ver": 1797254467604,
+  "ver": 1797855654589,
   "items": {
     "saved|applause": {
       "v": "Applause",
@@ -2794,8 +2794,8 @@
       "at": 1795083714909
     },
     "set|below": {
-      "v": true,
-      "at": 1795336236905
+      "v": false,
+      "at": 1797834996048
     },
     "set|bgOpacity": {
       "v": 73,
@@ -2830,8 +2830,8 @@
       "at": 1795083714909
     },
     "set|enabled": {
-      "v": true,
-      "at": 1795510027376
+      "v": false,
+      "at": 1797855654054
     },
     "set|engine": {
       "v": "youtube",
@@ -2886,8 +2886,8 @@
       "at": 1795083714909
     },
     "set|posBottom": {
-      "v": 19,
-      "at": 1795090339854
+      "v": 12,
+      "at": 1797835001220
     },
     "set|ratio": {
       "v": 1,
@@ -3289,23 +3289,13 @@
     },
     "sugg|accent": {
       "v": {
-        "at": 1795064109500,
-        "n": 6,
-        "s": 26.48,
-        "t": "This is how, and studying this will improve your listening skills and your American English accent.",
-        "v": "VGzoIww3B5w"
+        "at": 1797835126911,
+        "n": 11,
+        "s": 14,
+        "t": "about a confident, clear, relaxed American English accent?",
+        "v": "X734B1-3U2M"
       },
-      "at": 1795103420457
-    },
-    "sugg|adapt": {
-      "v": {
-        "at": 1795078429049,
-        "n": 3,
-        "s": 4.2,
-        "t": "that they've adapted. They're not they're not like Steph.",
-        "v": "37nsid4dTFE"
-      },
-      "at": 1795103420457
+      "at": 1797835131063
     },
     "sugg|arrive": {
       "v": {
@@ -3327,26 +3317,6 @@
       },
       "at": 1795510053381
     },
-    "sugg|baht": {
-      "v": {
-        "at": 1795089532066,
-        "n": 6,
-        "s": 85.425,
-        "t": "the common retirement visa. First, deposit 800,000 Thai Baht into a Thai",
-        "v": "KXLd05Wwn-Q"
-      },
-      "at": 1795103420457
-    },
-    "sugg|ball": {
-      "v": {
-        "at": 1795081573283,
-        "n": 36,
-        "s": 37.3,
-        "t": "What about this one? Are you a ball watcher or rim watcher?",
-        "v": "VtxlTRTlsRE"
-      },
-      "at": 1795103420457
-    },
     "sugg|bank": {
       "v": {
         "at": 1795504628395,
@@ -3356,16 +3326,6 @@
         "v": "8jP3zhnE0hQ"
       },
       "at": 1795504632492
-    },
-    "sugg|belong": {
-      "v": {
-        "at": 1794972892052,
-        "n": 7,
-        "s": 250.411,
-        "t": "When you ask people about belonging,",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
     },
     "sugg|berlin": {
       "v": {
@@ -3377,26 +3337,6 @@
       },
       "at": 1795104328637
     },
-    "sugg|bite": {
-      "v": {
-        "at": 1794998192672,
-        "n": 11,
-        "s": 151.053,
-        "t": "Stressed words are going to be longer, a little bit louder, they'll have a pitch change",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|bone": {
-      "v": {
-        "at": 1794905886607,
-        "n": 14,
-        "s": 61.88,
-        "t": "Well, if he's not here, he has a reason because there is not a cruel or careless bone in his body.",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
     "sugg|box": {
       "v": {
         "at": 1795103422872,
@@ -3406,26 +3346,6 @@
         "v": "arj7oStGLkU"
       },
       "at": 1795103426916
-    },
-    "sugg|brain": {
-      "v": {
-        "at": 1794993337148,
-        "n": 10,
-        "s": 196.097,
-        "t": "that the brains of procrastinators were actually different",
-        "v": "arj7oStGLkU"
-      },
-      "at": 1795103420457
-    },
-    "sugg|brook": {
-      "v": {
-        "at": 1795078429049,
-        "n": 6,
-        "s": 0.3,
-        "t": "Let's look at Brook and Horford in two different ways. Okay, so those are guys",
-        "v": "37nsid4dTFE"
-      },
-      "at": 1795103420457
     },
     "sugg|build": {
       "v": {
@@ -3437,46 +3357,6 @@
       },
       "at": 1795589014354
     },
-    "sugg|careless": {
-      "v": {
-        "at": 1794905886607,
-        "n": 17,
-        "s": 61.88,
-        "t": "Well, if he's not here, he has a reason because there is not a cruel or careless bone in his body.",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|category": {
-      "v": {
-        "at": 1795089532066,
-        "n": 10,
-        "s": 187.541,
-        "t": "Silver, Gold, and Platinum categories. That is, Silver, Gold, and Platinum.",
-        "v": "KXLd05Wwn-Q"
-      },
-      "at": 1795103420457
-    },
-    "sugg|cave": {
-      "v": {
-        "at": 1794903315876,
-        "n": 7,
-        "s": 95,
-        "t": "We went straight to Batu Caves",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
-    },
-    "sugg|clip": {
-      "v": {
-        "at": 1795078429049,
-        "n": 4,
-        "s": 261.494,
-        "t": "don't remember him saying that clip. Um but it's that's awesome.",
-        "v": "37nsid4dTFE"
-      },
-      "at": 1795103420457
-    },
     "sugg|coach": {
       "v": {
         "at": 1795589010211,
@@ -3487,45 +3367,15 @@
       },
       "at": 1795589014354
     },
-    "sugg|coin": {
-      "v": {
-        "at": 1794903315876,
-        "n": 8,
-        "s": 84.766,
-        "t": "doesn't accept coins or bills. It",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
-    },
-    "sugg|completely": {
-      "v": {
-        "at": 1795064109500,
-        "n": 13,
-        "s": 46.534,
-        "t": "No, I will not. Because the man who is coming here tonight is completely unlike you.",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|connection": {
-      "v": {
-        "at": 1794972892052,
-        "n": 13,
-        "s": 192.99,
-        "t": "So where I started was with connection.",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
-    },
     "sugg|conversation": {
       "v": {
-        "at": 1794975228299,
-        "n": 10,
-        "s": 138.592,
-        "t": "conversation with a friend. With customer service, try three things",
-        "v": "epMxQvdmq4M"
+        "at": 1797846099549,
+        "n": 38,
+        "s": 767.827,
+        "t": "top button is for creating a conversation.",
+        "v": "3pZUROFBjbE"
       },
-      "at": 1795103420457
+      "at": 1797846103702
     },
     "sugg|cost": {
       "v": {
@@ -3536,36 +3386,6 @@
         "v": "av3oi6AbHkc"
       },
       "at": 1795594055688
-    },
-    "sugg|courage": {
-      "v": {
-        "at": 1794972892052,
-        "n": 6,
-        "s": 67.291,
-        "t": "I tried to call deep on my courage.",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
-    },
-    "sugg|cruel": {
-      "v": {
-        "at": 1794905886607,
-        "n": 15,
-        "s": 61.88,
-        "t": "Well, if he's not here, he has a reason because there is not a cruel or careless bone in his body.",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|cuz": {
-      "v": {
-        "at": 1795078500267,
-        "n": 11,
-        "s": 110.9,
-        "t": "Yeah, Reggie's was different cuz they they almost tell you like, you know,",
-        "v": "VtxlTRTlsRE"
-      },
-      "at": 1795103420457
     },
     "sugg|dark": {
       "v": {
@@ -3587,16 +3407,6 @@
       },
       "at": 1795594055688
     },
-    "sugg|deadline": {
-      "v": {
-        "at": 1794993337148,
-        "n": 10,
-        "s": 109.724,
-        "t": "with three days until the deadline,",
-        "v": "arj7oStGLkU"
-      },
-      "at": 1795103420457
-    },
     "sugg|decide": {
       "v": {
         "at": 1795103422872,
@@ -3606,16 +3416,6 @@
         "v": "arj7oStGLkU"
       },
       "at": 1795103426916
-    },
-    "sugg|deposit": {
-      "v": {
-        "at": 1795089532066,
-        "n": 9,
-        "s": 85.425,
-        "t": "the common retirement visa. First, deposit 800,000 Thai Baht into a Thai",
-        "v": "KXLd05Wwn-Q"
-      },
-      "at": 1795103420457
     },
     "sugg|detail": {
       "v": {
@@ -3627,16 +3427,6 @@
       },
       "at": 1795589014354
     },
-    "sugg|direction": {
-      "v": {
-        "at": 1794903315876,
-        "n": 10,
-        "s": 117.983,
-        "t": "know which direction to go. Do",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
-    },
     "sugg|drug": {
       "v": {
         "at": 1795500608854,
@@ -3646,16 +3436,6 @@
         "v": "2Wf3xLuz5Kg"
       },
       "at": 1795500613010
-    },
-    "sugg|dunk": {
-      "v": {
-        "at": 1795078429049,
-        "n": 3,
-        "s": 405.795,
-        "t": "as guys that are just dunking on everyone, but his",
-        "v": "37nsid4dTFE"
-      },
-      "at": 1795103420457
     },
     "sugg|email": {
       "v": {
@@ -3669,13 +3449,13 @@
     },
     "sugg|english": {
       "v": {
-        "at": 1795504756367,
-        "n": 24,
-        "s": 0.4,
-        "t": "3 years ago when I met Chang, her English wasn't that good. Hey, but now she's fluent. Her English is",
-        "v": "l1-z5jJ1uuc"
+        "at": 1797835957015,
+        "n": 83,
+        "s": 0.1,
+        "t": "Hello English learners. I'm Emma, your host for today. If you're new here,",
+        "v": "cTwIXTlESu4"
       },
-      "at": 1795504760470
+      "at": 1797835961160
     },
     "sugg|euro": {
       "v": {
@@ -3686,16 +3466,6 @@
         "v": "2Wf3xLuz5Kg"
       },
       "at": 1795500613010
-    },
-    "sugg|expect": {
-      "v": {
-        "at": 1794975228299,
-        "n": 9,
-        "s": 171.992,
-        "t": "I wouldn't expect them to send another mug if they agreed to that request.",
-        "v": "epMxQvdmq4M"
-      },
-      "at": 1795103420457
     },
     "sugg|fade": {
       "v": {
@@ -3709,23 +3479,13 @@
     },
     "sugg|fear": {
       "v": {
-        "at": 1794972892052,
-        "n": 4,
-        "s": 283.212,
-        "t": "And shame is really easily understood as the fear of disconnection:",
-        "v": "iCvmsMzlF7o"
+        "at": 1797841520998,
+        "n": 2,
+        "s": 282.48,
+        "t": "maybe his fear will disappear. His back legs are hardly kicking at all.",
+        "v": "h0Dq7Sx0QNA"
       },
-      "at": 1795103420457
-    },
-    "sugg|finish": {
-      "v": {
-        "at": 1795078429049,
-        "n": 3,
-        "s": 391.695,
-        "t": "from all angles, finishing. Uh But I But I think what makes him that",
-        "v": "37nsid4dTFE"
-      },
-      "at": 1795103420457
+      "at": 1797841525134
     },
     "sugg|fix": {
       "v": {
@@ -3736,56 +3496,6 @@
         "v": "VtxlTRTlsRE"
       },
       "at": 1795589014354
-    },
-    "sugg|flap": {
-      "v": {
-        "at": 1795064109500,
-        "n": 8,
-        "s": 323.774,
-        "t": "Mean to, mean to,, it's a flap of the tongue. So not tt,",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|flatter": {
-      "v": {
-        "at": 1795064109500,
-        "n": 10,
-        "s": 167.133,
-        "t": "Unstressed syllables are going to be shorter, flatter in pitch, a little bit quieter,",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|flick": {
-      "v": {
-        "at": 1795078500267,
-        "n": 9,
-        "s": 106.5,
-        "t": "Great flick flick of the wrist. great flick of the wrist.",
-        "v": "VtxlTRTlsRE"
-      },
-      "at": 1795103420457
-    },
-    "sugg|floor": {
-      "v": {
-        "at": 1795078429049,
-        "n": 2,
-        "s": 72.8,
-        "t": "over over time and them to still be able to be on the floor and still make plays",
-        "v": "37nsid4dTFE"
-      },
-      "at": 1795103420457
-    },
-    "sugg|generation": {
-      "v": {
-        "at": 1795078429049,
-        "n": 3,
-        "s": 136.892,
-        "t": "that that is uh unimpressive. Can we call it a generation? I mean, you're",
-        "v": "37nsid4dTFE"
-      },
-      "at": 1795103420457
     },
     "sugg|german": {
       "v": {
@@ -3807,16 +3517,6 @@
       },
       "at": 1795500613010
     },
-    "sugg|growth": {
-      "v": {
-        "at": 1794907046935,
-        "n": 4,
-        "s": 35.6,
-        "t": "Yeah, I mean one word I always talk about is like the just growth mindset.",
-        "v": "37nsid4dTFE"
-      },
-      "at": 1795103420457
-    },
     "sugg|honestly": {
       "v": {
         "at": 1795500608854,
@@ -3827,26 +3527,6 @@
       },
       "at": 1795500613010
     },
-    "sugg|humor": {
-      "v": {
-        "at": 1795064109500,
-        "n": 14,
-        "s": 56.4,
-        "t": "wonderful sense of humor. But, he's not here.",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|indian": {
-      "v": {
-        "at": 1794903315876,
-        "n": 6,
-        "s": 388.2,
-        "t": "Many Indian laborers,",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
-    },
     "sugg|interest": {
       "v": {
         "at": 1795589010211,
@@ -3856,36 +3536,6 @@
         "v": "VtxlTRTlsRE"
       },
       "at": 1795589014354
-    },
-    "sugg|interview": {
-      "v": {
-        "at": 1794972892052,
-        "n": 5,
-        "s": 384.284,
-        "t": "Thousands of stories, hundreds of long interviews, focus groups.",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
-    },
-    "sugg|item": {
-      "v": {
-        "at": 1794975228299,
-        "n": 16,
-        "s": 32.5,
-        "t": "Then I see the broken item and realize the problem was already there.",
-        "v": "epMxQvdmq4M"
-      },
-      "at": 1795103420457
-    },
-    "sugg|lace": {
-      "v": {
-        "at": 1795078500267,
-        "n": 20,
-        "s": 26.1,
-        "t": "I'm a guy who don't like shooting against the laces.",
-        "v": "VtxlTRTlsRE"
-      },
-      "at": 1795103420457
     },
     "sugg|laughter": {
       "v": {
@@ -3909,53 +3559,13 @@
     },
     "sugg|leg": {
       "v": {
-        "at": 1795589010211,
-        "n": 7,
-        "s": 163.692,
-        "t": "Yeah. You know, it doesn't stop in the pocket. And so he has lots of legs. Yeah.",
-        "v": "VtxlTRTlsRE"
+        "at": 1797841520998,
+        "n": 3,
+        "s": 282.48,
+        "t": "maybe his fear will disappear. His back legs are hardly kicking at all.",
+        "v": "h0Dq7Sx0QNA"
       },
-      "at": 1795589014354
-    },
-    "sugg|length": {
-      "v": {
-        "at": 1795064109500,
-        "n": 7,
-        "s": 120.893,
-        "t": "Mean has more length and has a pitch change. In this case it's going down and up because we're on",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|letter": {
-      "v": {
-        "at": 1795064109500,
-        "n": 5,
-        "s": 1285.225,
-        "t": "uh vowel like in butter. So, in American English, it's so confusing because one letter can represent",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|link": {
-      "v": {
-        "at": 1795064109500,
-        "n": 15,
-        "s": 13.32,
-        "t": "You've Got Mail and do a full analysis of the American English pronunciation. Words that link",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|local": {
-      "v": {
-        "at": 1794903315876,
-        "n": 6,
-        "s": 10.016,
-        "t": "income like for the locals? What if I get caught for",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
+      "at": 1797841525134
     },
     "sugg|malaysia": {
       "v": {
@@ -3966,16 +3576,6 @@
         "v": "DBTKZ3wFnkY"
       },
       "at": 1795531864797
-    },
-    "sugg|map": {
-      "v": {
-        "at": 1794903315876,
-        "n": 7,
-        "s": 48.766,
-        "t": "checked the map, and it",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
     },
     "sugg|max": {
       "v": {
@@ -3996,16 +3596,6 @@
         "v": "VtxlTRTlsRE"
       },
       "at": 1795589014354
-    },
-    "sugg|message": {
-      "v": {
-        "at": 1794975228299,
-        "n": 12,
-        "s": 283.594,
-        "t": "conversation easier. Let me try a short message.",
-        "v": "epMxQvdmq4M"
-      },
-      "at": 1795103420457
     },
     "sugg|mhm": {
       "v": {
@@ -4029,43 +3619,23 @@
     },
     "sugg|month": {
       "v": {
-        "at": 1795103422872,
-        "n": 7,
-        "s": 69.257,
-        "t": "So I'd start off light, and I'd bump it up in the middle months, and then at the end, I would kick it up into high gear just like a little staircase.",
-        "v": "arj7oStGLkU"
+        "at": 1797841520998,
+        "n": 2,
+        "s": 35.92,
+        "t": "after 5 months of generous servings, Big Ron is now",
+        "v": "h0Dq7Sx0QNA"
       },
-      "at": 1795103426916
-    },
-    "sugg|mug": {
-      "v": {
-        "at": 1794975228299,
-        "n": 18,
-        "s": 37.1,
-        "t": "That's exactly what happened with a mug I ordered.",
-        "v": "epMxQvdmq4M"
-      },
-      "at": 1795103420457
-    },
-    "sugg|numb": {
-      "v": {
-        "at": 1794972892052,
-        "n": 11,
-        "s": 881.959,
-        "t": "We numb vulnerability —",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
+      "at": 1797841525134
     },
     "sugg|paper": {
       "v": {
-        "at": 1795103422872,
-        "n": 7,
-        "s": 12.645,
-        "t": "So in college, I was a government major, which means I had to write a lot of papers.",
-        "v": "arj7oStGLkU"
+        "at": 1797855491470,
+        "n": 3,
+        "s": 269.6,
+        "t": "couplets are usually written on red paper, but the color is changed to blue",
+        "v": "PrHSQ_zcTMQ"
       },
-      "at": 1795103426916
+      "at": 1797855495589
     },
     "sugg|park": {
       "v": {
@@ -4076,26 +3646,6 @@
         "v": "2Wf3xLuz5Kg"
       },
       "at": 1795500613010
-    },
-    "sugg|photo": {
-      "v": {
-        "at": 1794975228299,
-        "n": 8,
-        "s": 60.2,
-        "t": "couldn't use it the way I wanted. I took a photo before moving anything.",
-        "v": "epMxQvdmq4M"
-      },
-      "at": 1795103420457
-    },
-    "sugg|pitch": {
-      "v": {
-        "at": 1794905886607,
-        "n": 27,
-        "s": 81.44,
-        "t": "melodically, for a yes-no question, and that is his pitch goes up towards the end of the phrase.",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
     },
     "sugg|player": {
       "v": {
@@ -4117,35 +3667,15 @@
       },
       "at": 1795500613010
     },
-    "sugg|post": {
-      "v": {
-        "at": 1795078429049,
-        "n": 4,
-        "s": 23.3,
-        "t": "himself. A guy like Brook was a post player early in his career. The",
-        "v": "37nsid4dTFE"
-      },
-      "at": 1795103420457
-    },
     "sugg|practice": {
       "v": {
-        "at": 1795504756367,
-        "n": 9,
-        "s": 374.08,
-        "t": "because you haven't practiced speaking out loud enough. Now, speaking is just",
-        "v": "l1-z5jJ1uuc"
+        "at": 1797835126911,
+        "n": 6,
+        "s": 425.695,
+        "t": "particular sounds or conversation practice. Everybody who buys a",
+        "v": "X734B1-3U2M"
       },
-      "at": 1795504760470
-    },
-    "sugg|prefer": {
-      "v": {
-        "at": 1794975228299,
-        "n": 8,
-        "s": 191.392,
-        "t": "So now I'd prefer a refund. Two new mugs would be a lot of coffee pressure.",
-        "v": "epMxQvdmq4M"
-      },
-      "at": 1795103420457
+      "at": 1797835131063
     },
     "sugg|program": {
       "v": {
@@ -4157,46 +3687,6 @@
       },
       "at": 1795938273843
     },
-    "sugg|pronounce": {
-      "v": {
-        "at": 1795064109500,
-        "n": 8,
-        "s": 290.654,
-        "t": "Mean to him? So to, him, said quickly and not fully pronounced. The word to is a word that",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|property": {
-      "v": {
-        "at": 1795089532066,
-        "n": 7,
-        "s": 232.08,
-        "t": "These categories also require applicants to purchase properties meeting minimum",
-        "v": "KXLd05Wwn-Q"
-      },
-      "at": 1795103420457
-    },
-    "sugg|quickly": {
-      "v": {
-        "at": 1795064109500,
-        "n": 14,
-        "s": 20.12,
-        "t": "together, words where a sound is dropped or changes. How do Americans speak so quickly?",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|rain": {
-      "v": {
-        "at": 1794903315876,
-        "n": 6,
-        "s": 38.4,
-        "t": "rain again. I looked for shelter, and luckily there was",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
-    },
     "sugg|rational": {
       "v": {
         "at": 1795103422872,
@@ -4207,75 +3697,15 @@
       },
       "at": 1795103426916
     },
-    "sugg|refund": {
-      "v": {
-        "at": 1794975228299,
-        "n": 25,
-        "s": 167.892,
-        "t": "And could I get a refund means I'd like my money back.",
-        "v": "epMxQvdmq4M"
-      },
-      "at": 1795103420457
-    },
-    "sugg|request": {
-      "v": {
-        "at": 1794975228299,
-        "n": 11,
-        "s": 171.992,
-        "t": "I wouldn't expect them to send another mug if they agreed to that request.",
-        "v": "epMxQvdmq4M"
-      },
-      "at": 1795103420457
-    },
-    "sugg|require": {
-      "v": {
-        "at": 1795089532066,
-        "n": 5,
-        "s": 133.526,
-        "t": "reporting as required annually. So, Thailand’s characteristic is having",
-        "v": "KXLd05Wwn-Q"
-      },
-      "at": 1795103420457
-    },
-    "sugg|requirement": {
-      "v": {
-        "at": 1795089532066,
-        "n": 9,
-        "s": 80.566,
-        "t": "50 years old. There are three main ways to meet the financial requirements for",
-        "v": "KXLd05Wwn-Q"
-      },
-      "at": 1795103420457
-    },
-    "sugg|research": {
-      "v": {
-        "at": 1794972892052,
-        "n": 11,
-        "s": 100.177,
-        "t": "about a piece of my research that fundamentally expanded my perception",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
-    },
     "sugg|restaurant": {
       "v": {
-        "at": 1795532254077,
-        "n": 8,
-        "s": 227.92,
-        "t": "What is the name of the restaurant we're going to now?",
-        "v": "KiEFHG2wpcA"
+        "at": 1797855481656,
+        "n": 20,
+        "s": 0.517,
+        "t": "This is the number one ranked restaurant in the world.",
+        "v": "F110wRAehGs"
       },
-      "at": 1795532259303
-    },
-    "sugg|retire": {
-      "v": {
-        "at": 1795089532066,
-        "n": 5,
-        "s": 8.194,
-        "t": "retire in a Southeast Asian country, would you choose Malaysia, Vietnam, or",
-        "v": "KXLd05Wwn-Q"
-      },
-      "at": 1795103420457
+      "at": 1797855485811
     },
     "sugg|retirement": {
       "v": {
@@ -4297,55 +3727,25 @@
       },
       "at": 1795589014354
     },
-    "sugg|shame": {
-      "v": {
-        "at": 1794972892052,
-        "n": 10,
-        "s": 279.364,
-        "t": "And it turned out to be shame.",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
-    },
-    "sugg|shape": {
-      "v": {
-        "at": 1795064109500,
-        "n": 11,
-        "s": 156.813,
-        "t": "either a scoop up or a up and down shape.",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
-    "sugg|shooter": {
-      "v": {
-        "at": 1795081573283,
-        "n": 31,
-        "s": 41.4,
-        "t": "Yeah. As a good free throw shooter, it's hard",
-        "v": "VtxlTRTlsRE"
-      },
-      "at": 1795103420457
-    },
     "sugg|situation": {
       "v": {
-        "at": 1795103422872,
-        "n": 4,
-        "s": 426.703,
-        "t": "And the question is, in this situation, with the Monkey behind the wheel, how does the procrastinator ever get himself over here to this blue zone,",
-        "v": "arj7oStGLkU"
+        "at": 1797835957015,
+        "n": 69,
+        "s": 165.592,
+        "t": "notice the situation, and allow your brain to become familiar with the sound of natural American speech.",
+        "v": "cTwIXTlESu4"
       },
-      "at": 1795103426916
+      "at": 1797835961160
     },
     "sugg|skill": {
       "v": {
-        "at": 1795078429049,
-        "n": 4,
-        "s": 382.995,
-        "t": "think uh I was feel like Kyrie is maybe the most Probably the most skilled",
-        "v": "37nsid4dTFE"
+        "at": 1797846099549,
+        "n": 39,
+        "s": 96.64,
+        "t": "lessons learned, the practical skills I've accumulated,",
+        "v": "3pZUROFBjbE"
       },
-      "at": 1795103420457
+      "at": 1797846103702
     },
     "sugg|skip": {
       "v": {
@@ -4354,16 +3754,6 @@
         "s": 178.36,
         "t": "Oh my god, if you skip the line. If you skip the line,",
         "v": "2Wf3xLuz5Kg"
-      },
-      "at": 1795103420457
-    },
-    "sugg|social": {
-      "v": {
-        "at": 1794972892052,
-        "n": 5,
-        "s": 133.077,
-        "t": "that I have a bachelor's and a master's in social work,",
-        "v": "iCvmsMzlF7o"
       },
       "at": 1795103420457
     },
@@ -4397,26 +3787,6 @@
       },
       "at": 1795510053381
     },
-    "sugg|station": {
-      "v": {
-        "at": 1794903315876,
-        "n": 7,
-        "s": 49.733,
-        "t": "seems I've arrived at a subway station. Time to",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
-    },
-    "sugg|store": {
-      "v": {
-        "at": 1794975228299,
-        "n": 11,
-        "s": 339.594,
-        "t": "customer and I'll be the customer service agent for an imaginary store.",
-        "v": "epMxQvdmq4M"
-      },
-      "at": 1795103420457
-    },
     "sugg|stress": {
       "v": {
         "at": 1795500608854,
@@ -4426,16 +3796,6 @@
         "v": "2Wf3xLuz5Kg"
       },
       "at": 1795500613010
-    },
-    "sugg|struggle": {
-      "v": {
-        "at": 1794972892052,
-        "n": 11,
-        "s": 24.132,
-        "t": "“I'm really struggling with how to write about you on the little flyer.”",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
     },
     "sugg|study": {
       "v": {
@@ -4477,36 +3837,6 @@
       },
       "at": 1795103420457
     },
-    "sugg|therapist": {
-      "v": {
-        "at": 1794972892052,
-        "n": 6,
-        "s": 688.508,
-        "t": "I call it a breakdown; my therapist calls it a spiritual awakening.",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
-    },
-    "sugg|ticket": {
-      "v": {
-        "at": 1794903315876,
-        "n": 18,
-        "s": 11.383,
-        "t": "not buying a ticket at a museum?",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
-    },
-    "sugg|tongue": {
-      "v": {
-        "at": 1794998192672,
-        "n": 11,
-        "s": 323.774,
-        "t": "Mean to, mean to,, it's a flap of the tongue. So not tt,",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
-    },
     "sugg|torture": {
       "v": {
         "at": 1795500608854,
@@ -4527,45 +3857,25 @@
       },
       "at": 1795500613010
     },
-    "sugg|tower": {
-      "v": {
-        "at": 1794903315876,
-        "n": 8,
-        "s": 7.383,
-        "t": "world's tallest Petronas Twin Towers worth? What's the",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
-    },
     "sugg|train": {
       "v": {
-        "at": 1795938269694,
-        "n": 4,
-        "s": 0.166,
-        "t": "Actually, applying for the German dual vocational training program starts much",
-        "v": "r73RbL0L3kU"
+        "at": 1797835126911,
+        "n": 6,
+        "s": 25.2,
+        "t": "training, and your future self gets a brand new voice, effortlessly speaking",
+        "v": "X734B1-3U2M"
       },
-      "at": 1795938273843
-    },
-    "sugg|unlike": {
-      "v": {
-        "at": 1795064109500,
-        "n": 13,
-        "s": 46.534,
-        "t": "No, I will not. Because the man who is coming here tonight is completely unlike you.",
-        "v": "VGzoIww3B5w"
-      },
-      "at": 1795103420457
+      "at": 1797835131063
     },
     "sugg|useful": {
       "v": {
-        "at": 1794975228299,
-        "n": 10,
-        "s": 197.592,
-        "t": "Then say I'd prefer a refund, please. I'd prefer is useful because it shows",
-        "v": "epMxQvdmq4M"
+        "at": 1797835957015,
+        "n": 55,
+        "s": 58.9,
+        "t": "Along the way, you'll hear useful everyday expressions, common sentence",
+        "v": "cTwIXTlESu4"
       },
-      "at": 1795103420457
+      "at": 1797835961160
     },
     "sugg|visa": {
       "v": {
@@ -4574,26 +3884,6 @@
         "s": 19.583,
         "t": "must first check if they offer specific long-term visas.",
         "v": "KXLd05Wwn-Q"
-      },
-      "at": 1795103420457
-    },
-    "sugg|vulnerability": {
-      "v": {
-        "at": 1794972892052,
-        "n": 17,
-        "s": 321.174,
-        "t": "The thing that underpinned this was excruciating vulnerability.",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
-    },
-    "sugg|vulnerable": {
-      "v": {
-        "at": 1794972892052,
-        "n": 6,
-        "s": 595.679,
-        "t": "They believed that what made them vulnerable made them beautiful.",
-        "v": "iCvmsMzlF7o"
       },
       "at": 1795103420457
     },
@@ -4606,16 +3896,6 @@
         "v": "8jP3zhnE0hQ"
       },
       "at": 1795504632492
-    },
-    "sugg|wear": {
-      "v": {
-        "at": 1794903315876,
-        "n": 9,
-        "s": 240.566,
-        "t": "Wearing a headscarf in Malaysia is",
-        "v": "tXVEjWdvjJM"
-      },
-      "at": 1795103420457
     },
     "sugg|wheel": {
       "v": {
@@ -4636,16 +3916,6 @@
         "v": "2Wf3xLuz5Kg"
       },
       "at": 1795500613010
-    },
-    "sugg|worthy": {
-      "v": {
-        "at": 1794972892052,
-        "n": 5,
-        "s": 291.793,
-        "t": "that I won't be worthy of connection?",
-        "v": "iCvmsMzlF7o"
-      },
-      "at": 1795103420457
     },
     "marks|rock": {
       "v": "known",
@@ -6093,13 +5363,13 @@
     },
     "sugg|grow": {
       "v": {
-        "at": 1795335017823,
-        "n": 5,
-        "s": 100.3,
-        "t": "in basketball, in swimming. As a child growing up in the American Virgin Islands, Duncan and his two sisters were highly rated swimmers, urged on by their",
-        "v": "8jP3zhnE0hQ"
+        "at": 1797841520998,
+        "n": 3,
+        "s": 226.36,
+        "t": "grow into a more confident canine. Atom should be a good swimmer. He's a",
+        "v": "h0Dq7Sx0QNA"
       },
-      "at": 1795335021971
+      "at": 1797841525134
     },
     "sugg|history": {
       "v": {
@@ -7198,13 +6468,13 @@
     },
     "sugg|language": {
       "v": {
-        "at": 1795504756367,
-        "n": 5,
-        "s": 491.28,
-        "t": "slightly above your level and without subtitles. When learning any language,",
-        "v": "l1-z5jJ1uuc"
+        "at": 1797835126911,
+        "n": 4,
+        "s": 75.6,
+        "t": "out of the voice of your native language and develop a totally new way to speak",
+        "v": "X734B1-3U2M"
       },
-      "at": 1795504760470
+      "at": 1797835131063
     },
     "sugg|loud": {
       "v": {
@@ -7258,13 +6528,13 @@
     },
     "sugg|video": {
       "v": {
-        "at": 1795504756367,
-        "n": 13,
-        "s": 218.159,
-        "t": "But what if you don't know the name for something? Either you watch my videos or",
-        "v": "l1-z5jJ1uuc"
+        "at": 1797855481656,
+        "n": 5,
+        "s": 21.289,
+        "t": "air to get here. In today’s video, I’ll take you to Peru",
+        "v": "F110wRAehGs"
       },
-      "at": 1795504760470
+      "at": 1797855485811
     },
     "sugg|visual": {
       "v": {
@@ -7406,13 +6676,13 @@
     },
     "sugg|dish": {
       "v": {
-        "at": 1795532254077,
-        "n": 5,
-        "s": 252.25,
-        "t": "We are eating a dish called nasi campur,",
-        "v": "KiEFHG2wpcA"
+        "at": 1797855481656,
+        "n": 25,
+        "s": 155.098,
+        "t": "altitude of 4,200 meters in Peru. It is said that all of Central's dishes",
+        "v": "F110wRAehGs"
       },
-      "at": 1795532259303
+      "at": 1797855485811
     },
     "sugg|egg": {
       "v": {
@@ -7446,23 +6716,23 @@
     },
     "sugg|noodle": {
       "v": {
-        "at": 1795531860762,
-        "n": 43,
-        "s": 553.6,
-        "t": "Its curry noodles",
-        "v": "DBTKZ3wFnkY"
+        "at": 1797854682861,
+        "n": 24,
+        "s": 612.298,
+        "t": "pork trotter gravy. I think it's served with rice. You can also get noodles. And",
+        "v": "dwbHAdauKpg"
       },
-      "at": 1795531864797
+      "at": 1797854686986
     },
     "sugg|rice": {
       "v": {
-        "at": 1795531860762,
-        "n": 23,
-        "s": 560.8,
-        "t": "And this Rendang chicken rice",
-        "v": "DBTKZ3wFnkY"
+        "at": 1797854682861,
+        "n": 10,
+        "s": 612.298,
+        "t": "pork trotter gravy. I think it's served with rice. You can also get noodles. And",
+        "v": "dwbHAdauKpg"
       },
-      "at": 1795531864797
+      "at": 1797854686986
     },
     "sugg|soft": {
       "v": {
@@ -7476,23 +6746,23 @@
     },
     "sugg|super": {
       "v": {
-        "at": 1795531860762,
-        "n": 35,
-        "s": 218.033,
-        "t": "really super close",
-        "v": "DBTKZ3wFnkY"
+        "at": 1797854682861,
+        "n": 8,
+        "s": 23.6,
+        "t": "alleys. Look at this guys, in the outskirts of Chengdu. Super deep hidden",
+        "v": "dwbHAdauKpg"
       },
-      "at": 1795531864797
+      "at": 1797854686986
     },
     "sugg|taste": {
       "v": {
-        "at": 1795532254077,
-        "n": 8,
-        "s": 393.689,
-        "t": "as - I can just taste a very - a very faint hint of shrimp paste in it. The beef dish. The cubes of beef and",
-        "v": "KiEFHG2wpcA"
+        "at": 1797855481656,
+        "n": 9,
+        "s": 215.899,
+        "t": "It tastes sweet, it's very soft inside, with a slight crunch, feeling just like",
+        "v": "F110wRAehGs"
       },
-      "at": 1795532259303
+      "at": 1797855485811
     },
     "sugg|error": {
       "v": {
@@ -7536,13 +6806,13 @@
     },
     "sugg|fish": {
       "v": {
-        "at": 1795532254077,
-        "n": 12,
-        "s": 262.84,
-        "t": "I chose a couple of different fish, chickens and",
-        "v": "KiEFHG2wpcA"
+        "at": 1797855481656,
+        "n": 6,
+        "s": 635.651,
+        "t": "fishes. Uh-huh.",
+        "v": "F110wRAehGs"
       },
-      "at": 1795532259303
+      "at": 1797855485811
     },
     "sugg|hahaha": {
       "v": {
@@ -7626,13 +6896,13 @@
     },
     "sugg|travel": {
       "v": {
-        "at": 1795526063328,
-        "n": 6,
-        "s": 40.316,
-        "t": "we went to the cheapest travel agency on the island",
-        "v": "U_ee35WUjiw"
+        "at": 1797834972918,
+        "n": 3,
+        "s": 22.433,
+        "t": "We're always traveling, we're never home",
+        "v": "fUTnmBp3rhk"
       },
-      "at": 1795526067476
+      "at": 1797834977013
     },
     "sugg|adventure": {
       "v": {
@@ -7706,13 +6976,13 @@
     },
     "sugg|mountain": {
       "v": {
-        "at": 1795530929705,
+        "at": 1797834972918,
         "n": 5,
-        "s": 27.225,
-        "t": "mountain climbing",
-        "v": "lXZIwBJ8o0w"
+        "s": 99.566,
+        "t": "that the mountains aren't changing color",
+        "v": "fUTnmBp3rhk"
       },
-      "at": 1795530933843
+      "at": 1797834977013
     },
     "sugg|reach": {
       "v": {
@@ -7756,23 +7026,23 @@
     },
     "sugg|beef": {
       "v": {
-        "at": 1795532254077,
-        "n": 6,
-        "s": 265.99,
-        "t": "beef. The food looks awesome and our guide Wankesh is gonna",
-        "v": "KiEFHG2wpcA"
+        "at": 1797854682861,
+        "n": 7,
+        "s": 136.892,
+        "t": "That's hot pot beef fat. Oh my god.",
+        "v": "dwbHAdauKpg"
       },
-      "at": 1795532259303
+      "at": 1797854686986
     },
     "sugg|chicken": {
       "v": {
-        "at": 1795532254077,
-        "n": 6,
-        "s": 262.84,
-        "t": "I chose a couple of different fish, chickens and",
-        "v": "KiEFHG2wpcA"
+        "at": 1797834972918,
+        "n": 5,
+        "s": 62.566,
+        "t": "Chickens also come through, and not just any chickens",
+        "v": "fUTnmBp3rhk"
       },
-      "at": 1795532259303
+      "at": 1797834977013
     },
     "sugg|extremely": {
       "v": {
@@ -7786,23 +7056,23 @@
     },
     "sugg|flight": {
       "v": {
-        "at": 1795532254077,
-        "n": 8,
-        "s": 0,
-        "t": "Good morning, everyone. It's Mark Wiens and it is a very early morning here in Bangkok. We got a flight at 2 a.m.",
-        "v": "KiEFHG2wpcA"
+        "at": 1797841694668,
+        "n": 21,
+        "s": 76.806,
+        "t": "In total, that's 40 million flights a year.",
+        "v": "Q64UAFCS3Jg"
       },
-      "at": 1795532259303
+      "at": 1797841698759
     },
     "sugg|fresh": {
       "v": {
-        "at": 1795532254078,
-        "n": 4,
-        "s": 672,
-        "t": "Some kind of chips and like dip and then there's a fresh",
-        "v": "KiEFHG2wpcA"
+        "at": 1797854682861,
+        "n": 7,
+        "s": 125.992,
+        "t": "That's fermented broad bean paste. Oh, and fresh",
+        "v": "dwbHAdauKpg"
       },
-      "at": 1795532259303
+      "at": 1797854686986
     },
     "sugg|mmm": {
       "v": {
@@ -7936,13 +7206,13 @@
     },
     "sugg|model": {
       "v": {
-        "at": 1795594051546,
-        "n": 62,
-        "s": 74.234,
-        "t": "mainly designed to guard against these large Chinese model developers. The",
-        "v": "av3oi6AbHkc"
+        "at": 1797846099549,
+        "n": 40,
+        "s": 2.58,
+        "t": "Claude and ChatGPT are currently the most cutting-edge AI models globally, far",
+        "v": "3pZUROFBjbE"
       },
-      "at": 1795594055688
+      "at": 1797846103702
     },
     "sugg|price": {
       "v": {
@@ -8016,13 +7286,13 @@
     },
     "sugg|often": {
       "v": {
-        "at": 1795938269694,
-        "n": 3,
-        "s": 33.866,
-        "t": "Positions are often released a year",
-        "v": "r73RbL0L3kU"
+        "at": 1797835957015,
+        "n": 85,
+        "s": 220.192,
+        "t": "but the sound is different. Going to often becomes gonna in casual speech.",
+        "v": "cTwIXTlESu4"
       },
-      "at": 1795938273843
+      "at": 1797835961160
     },
     "sugg|period": {
       "v": {
@@ -8073,6 +7343,1086 @@
         "sec": 110
       },
       "at": 1797254467436
+    },
+    "sugg|autumn": {
+      "v": {
+        "at": 1797834972918,
+        "n": 5,
+        "s": 105.833,
+        "t": "We get a little, tiny bit of autumn in this village",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|bamboo": {
+      "v": {
+        "at": 1797834972918,
+        "n": 5,
+        "s": 37.4,
+        "t": "in this quiet bamboo village",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|bark": {
+      "v": {
+        "at": 1797834972918,
+        "n": 5,
+        "s": 5.633,
+        "t": "Why are you barking at MY house",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|bike": {
+      "v": {
+        "at": 1797834972918,
+        "n": 6,
+        "s": 335.3,
+        "t": "Dahon's all-new LUNDEN M7 trifold bike",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|christmas": {
+      "v": {
+        "at": 1797834972918,
+        "n": 5,
+        "s": 132.333,
+        "t": "So it goes practically up until Christmas",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|color": {
+      "v": {
+        "at": 1797834972918,
+        "n": 3,
+        "s": 99.566,
+        "t": "that the mountains aren't changing color",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|fly": {
+      "v": {
+        "at": 1797834972918,
+        "n": 3,
+        "s": 798.966,
+        "t": "“Gijhild”-ing... a fly?",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|neighbor": {
+      "v": {
+        "at": 1797834972918,
+        "n": 5,
+        "s": 0,
+        "t": "Our neighbors got a new guard dog",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|ride": {
+      "v": {
+        "at": 1797834972918,
+        "n": 5,
+        "s": 333.9,
+        "t": "to ride around Hangzhou with",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|script": {
+      "v": {
+        "at": 1797834972918,
+        "n": 4,
+        "s": 742.266,
+        "t": "The script is a big part of why",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|tree": {
+      "v": {
+        "at": 1797834972918,
+        "n": 10,
+        "s": 90.1,
+        "t": "There's a ratio of like one tree per hundred bamboos here",
+        "v": "fUTnmBp3rhk"
+      },
+      "at": 1797834977013
+    },
+    "sugg|village": {
+      "v": {
+        "at": 1797855491470,
+        "n": 5,
+        "s": 880.639,
+        "t": "and shows begin to gather momentum. Each village usually has one or two favorite",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|academy": {
+      "v": {
+        "at": 1797835126911,
+        "n": 18,
+        "s": 19.8,
+        "t": "Purchase Rachel's English Academy now at an amazing price. Invest your time and",
+        "v": "X734B1-3U2M"
+      },
+      "at": 1797835131063
+    },
+    "sugg|amaze": {
+      "v": {
+        "at": 1797854682861,
+        "n": 9,
+        "s": 204.492,
+        "t": "Amazing. There it is.",
+        "v": "dwbHAdauKpg"
+      },
+      "at": 1797854686986
+    },
+    "sugg|american": {
+      "v": {
+        "at": 1797835126911,
+        "n": 14,
+        "s": 14,
+        "t": "about a confident, clear, relaxed American English accent?",
+        "v": "X734B1-3U2M"
+      },
+      "at": 1797835131063
+    },
+    "sugg|audio": {
+      "v": {
+        "at": 1797835126911,
+        "n": 9,
+        "s": 108,
+        "t": "learning. Every lesson also comes with an audio soundboard. The audio",
+        "v": "X734B1-3U2M"
+      },
+      "at": 1797835131063
+    },
+    "sugg|habit": {
+      "v": {
+        "at": 1797835126911,
+        "n": 5,
+        "s": 140.392,
+        "t": "your own English speaking habit. You can download the audio to listen to while",
+        "v": "X734B1-3U2M"
+      },
+      "at": 1797835131063
+    },
+    "sugg|method": {
+      "v": {
+        "at": 1797835126911,
+        "n": 8,
+        "s": 387.095,
+        "t": "weeks, and this is where you really learn how the method will work to change",
+        "v": "X734B1-3U2M"
+      },
+      "at": 1797835131063
+    },
+    "sugg|placement": {
+      "v": {
+        "at": 1797835126911,
+        "n": 8,
+        "s": 303.494,
+        "t": "extremely important part of the American accent is placement, and we go in depth",
+        "v": "X734B1-3U2M"
+      },
+      "at": 1797835131063
+    },
+    "sugg|student": {
+      "v": {
+        "at": 1797835126911,
+        "n": 10,
+        "s": 37,
+        "t": "gift? My students get promotions at work,",
+        "v": "X734B1-3U2M"
+      },
+      "at": 1797835131063
+    },
+    "sugg|teacher": {
+      "v": {
+        "at": 1797835126911,
+        "n": 5,
+        "s": 451.495,
+        "t": "with a Rachel's English teacher and ask your questions. So if you ever feel",
+        "v": "X734B1-3U2M"
+      },
+      "at": 1797835131063
+    },
+    "wimg|concentrate": {
+      "v": {
+        "c": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/00664jfCuisine_of_Bulacan_food_and_fruitsfvf_35.jpg/500px-00664jfCuisine_of_Bulacan_food_and_fruitsfvf_35.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/No_Name_Frozen_Juice_Concentrate_%28Assorted%29.jpg/500px-No_Name_Frozen_Juice_Concentrate_%28Assorted%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        ],
+        "o": 0
+      },
+      "at": 1797835148387
+    },
+    "sugg|common": {
+      "v": {
+        "at": 1797835957015,
+        "n": 82,
+        "s": 58.9,
+        "t": "Along the way, you'll hear useful everyday expressions, common sentence",
+        "v": "cTwIXTlESu4"
+      },
+      "at": 1797835961160
+    },
+    "sugg|context": {
+      "v": {
+        "at": 1797835957015,
+        "n": 65,
+        "s": 656.598,
+        "t": "information that the listener can easily understand from context.",
+        "v": "cTwIXTlESu4"
+      },
+      "at": 1797835961160
+    },
+    "sugg|expression": {
+      "v": {
+        "at": 1797835957015,
+        "n": 69,
+        "s": 58.9,
+        "t": "Along the way, you'll hear useful everyday expressions, common sentence",
+        "v": "cTwIXTlESu4"
+      },
+      "at": 1797835961160
+    },
+    "sugg|imagine": {
+      "v": {
+        "at": 1797835957015,
+        "n": 103,
+        "s": 204.492,
+        "t": "problem. Now, listen again, but this time imagine how an American speaker",
+        "v": "cTwIXTlESu4"
+      },
+      "at": 1797835961160
+    },
+    "sugg|natural": {
+      "v": {
+        "at": 1797835957015,
+        "n": 102,
+        "s": 50.6,
+        "t": "and comfortable English and then gradually move toward more natural,",
+        "v": "cTwIXTlESu4"
+      },
+      "at": 1797835961160
+    },
+    "sugg|naturally": {
+      "v": {
+        "at": 1797835957015,
+        "n": 50,
+        "s": 41.4,
+        "t": "American English more naturally, especially the kind of fast, connected",
+        "v": "cTwIXTlESu4"
+      },
+      "at": 1797835961160
+    },
+    "sugg|notice": {
+      "v": {
+        "at": 1797835957015,
+        "n": 85,
+        "s": 119.492,
+        "t": "examples, repeat useful expressions, and help you notice what native speakers",
+        "v": "cTwIXTlESu4"
+      },
+      "at": 1797835961160
+    },
+    "sugg|sentence": {
+      "v": {
+        "at": 1797835957015,
+        "n": 80,
+        "s": 58.9,
+        "t": "Along the way, you'll hear useful everyday expressions, common sentence",
+        "v": "cTwIXTlESu4"
+      },
+      "at": 1797835961160
+    },
+    "sugg|speaker": {
+      "v": {
+        "at": 1797835957015,
+        "n": 124,
+        "s": 46.1,
+        "t": "English that native speakers use in everyday life. We'll begin with clear",
+        "v": "cTwIXTlESu4"
+      },
+      "at": 1797835961160
+    },
+    "sugg|speech": {
+      "v": {
+        "at": 1797855491470,
+        "n": 3,
+        "s": 356.08,
+        "t": "speech. Foreign speech. Foreign speech.",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|anxiety": {
+      "v": {
+        "at": 1797841520998,
+        "n": 5,
+        "s": 193.76,
+        "t": "At 11 months old, this gangly Weimaraner adolescent is crippled with anxiety.",
+        "v": "h0Dq7Sx0QNA"
+      },
+      "at": 1797841525134
+    },
+    "sugg|atom": {
+      "v": {
+        "at": 1797841520998,
+        "n": 9,
+        "s": 191.08,
+        "t": "Meet Atom. [music]",
+        "v": "h0Dq7Sx0QNA"
+      },
+      "at": 1797841525134
+    },
+    "sugg|difficult": {
+      "v": {
+        "at": 1797841520998,
+        "n": 2,
+        "s": 425.12,
+        "t": "Broken nights aren't the only thing Harinder is finding difficult. Anuup",
+        "v": "h0Dq7Sx0QNA"
+      },
+      "at": 1797841525134
+    },
+    "sugg|healthy": {
+      "v": {
+        "at": 1797841520998,
+        "n": 3,
+        "s": 55.2,
+        "t": "Come on. A healthy appetite will assist the",
+        "v": "h0Dq7Sx0QNA"
+      },
+      "at": 1797841525134
+    },
+    "sugg|join": {
+      "v": {
+        "at": 1797855491470,
+        "n": 2,
+        "s": 890.16,
+        "t": "join together to perform in the local market town.",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|puppy": {
+      "v": {
+        "at": 1797841520998,
+        "n": 9,
+        "s": 0.44,
+        "t": "This little chap is Big Ron, an English Bulldog puppy.",
+        "v": "h0Dq7Sx0QNA"
+      },
+      "at": 1797841525134
+    },
+    "sugg|selective": {
+      "v": {
+        "at": 1797841520998,
+        "n": 3,
+        "s": 518.32,
+        "t": "as you guys have seen. Selective hearing.",
+        "v": "h0Dq7Sx0QNA"
+      },
+      "at": 1797841525134
+    },
+    "sugg|swim": {
+      "v": {
+        "at": 1797841520998,
+        "n": 5,
+        "s": 217.239,
+        "t": "Today, Atom's mom has arranged a swimming lesson.",
+        "v": "h0Dq7Sx0QNA"
+      },
+      "at": 1797841525134
+    },
+    "sugg|teen": {
+      "v": {
+        "at": 1797841520998,
+        "n": 4,
+        "s": 180.76,
+        "t": "Sweet dreams, Big Ron. One of our terrible teens is feeling",
+        "v": "h0Dq7Sx0QNA"
+      },
+      "at": 1797841525134
+    },
+    "sugg|treat": {
+      "v": {
+        "at": 1797841520998,
+        "n": 3,
+        "s": 494.2,
+        "t": "have to have treats on you, okay?",
+        "v": "h0Dq7Sx0QNA"
+      },
+      "at": 1797841525134
+    },
+    "sugg|whether": {
+      "v": {
+        "at": 1797841520998,
+        "n": 2,
+        "s": 241.96,
+        "t": "But when the penny drops, he's unsure whether to take the plunge.",
+        "v": "h0Dq7Sx0QNA"
+      },
+      "at": 1797841525134
+    },
+    "sugg|airline": {
+      "v": {
+        "at": 1797841694668,
+        "n": 13,
+        "s": 97.059,
+        "t": "Gate Gourmet is the world's largest airline catering",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|board": {
+      "v": {
+        "at": 1797841694668,
+        "n": 11,
+        "s": 70.032,
+        "t": "will board a plane.",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|cart": {
+      "v": {
+        "at": 1797841694668,
+        "n": 14,
+        "s": 596.824,
+        "t": "the cart that the tray is in, even the ice that's",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|cater": {
+      "v": {
+        "at": 1797841694668,
+        "n": 8,
+        "s": 97.059,
+        "t": "Gate Gourmet is the world's largest airline catering",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|class": {
+      "v": {
+        "at": 1797841694668,
+        "n": 10,
+        "s": 458.753,
+        "t": "75% of meals produced at LAX are for economy class passengers.",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|cook": {
+      "v": {
+        "at": 1797841694668,
+        "n": 11,
+        "s": 132.427,
+        "t": "I think that when people realize that we're actually cooking",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|gate": {
+      "v": {
+        "at": 1797841694668,
+        "n": 13,
+        "s": 97.059,
+        "t": "Gate Gourmet is the world's largest airline catering",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|kitchen": {
+      "v": {
+        "at": 1797841694668,
+        "n": 18,
+        "s": 17.213,
+        "t": "in kitchens around the world.",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|load": {
+      "v": {
+        "at": 1797841694668,
+        "n": 7,
+        "s": 765.527,
+        "t": "loaded for the day's flights.",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|meal": {
+      "v": {
+        "at": 1797841694668,
+        "n": 31,
+        "s": 1.396,
+        "t": "On an average day, 2.7 million airplane meals",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|passenger": {
+      "v": {
+        "at": 1797841694668,
+        "n": 16,
+        "s": 229.192,
+        "t": "So the flight has 160 passengers.",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|plane": {
+      "v": {
+        "at": 1797841694668,
+        "n": 10,
+        "s": 55.55,
+        "t": "Over 4 billion individual plane trips",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|prepare": {
+      "v": {
+        "at": 1797841694668,
+        "n": 7,
+        "s": 5.168,
+        "t": "are prepared and eaten worldwide.",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|strawberry": {
+      "v": {
+        "at": 1797841694668,
+        "n": 8,
+        "s": 904.332,
+        "t": "Strawberries for the fresh fruit salad in economy class",
+        "v": "Q64UAFCS3Jg"
+      },
+      "at": 1797841698759
+    },
+    "sugg|animal": {
+      "v": {
+        "at": 1797841839050,
+        "n": 16,
+        "s": 198.74,
+        "t": "seemingly empty of animals of any kind.",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|during": {
+      "v": {
+        "at": 1797841839050,
+        "n": 5,
+        "s": 291.207,
+        "t": "to keep itself alive during the long winter.",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|female": {
+      "v": {
+        "at": 1797841839050,
+        "n": 8,
+        "s": 561.352,
+        "t": "But, like this four-year-old female,",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|forest": {
+      "v": {
+        "at": 1797841839050,
+        "n": 50,
+        "s": 94.677,
+        "t": "Forests.",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|hunt": {
+      "v": {
+        "at": 1797841839050,
+        "n": 6,
+        "s": 403.444,
+        "t": "that their future still depends on having vast areas of forest in which to hunt.",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|madagascar": {
+      "v": {
+        "at": 1797841839050,
+        "n": 6,
+        "s": 2002,
+        "t": "Madagascar has a forest",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|male": {
+      "v": {
+        "at": 1797841839050,
+        "n": 10,
+        "s": 279.988,
+        "t": "A male Siberian tiger patrols a territory of almost 2,000 square kilometers,",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|planet": {
+      "v": {
+        "at": 1797841839050,
+        "n": 5,
+        "s": 40.373,
+        "t": "For the very first time, we looked back at our own planet.",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|river": {
+      "v": {
+        "at": 1797855481656,
+        "n": 6,
+        "s": 248.64,
+        "t": "Peruvian pumpkin. Inside, there's a soup made from river shrimp, let's see how it",
+        "v": "F110wRAehGs"
+      },
+      "at": 1797855485811
+    },
+    "sugg|search": {
+      "v": {
+        "at": 1797841839050,
+        "n": 5,
+        "s": 365.99,
+        "t": "as all the animals search for the life-giving stands of pine.",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|species": {
+      "v": {
+        "at": 1797841839050,
+        "n": 6,
+        "s": 128.962,
+        "t": "They are key to our climate, and home to countless unique species.",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|wild": {
+      "v": {
+        "at": 1797841839050,
+        "n": 5,
+        "s": 262.804,
+        "t": "These are the most intimate pictures of them in the wild yet taken.",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|winter": {
+      "v": {
+        "at": 1797841839050,
+        "n": 5,
+        "s": 192.984,
+        "t": "and now, in the middle of winter, it's largely silent,",
+        "v": "JkaxUblCGz0"
+      },
+      "at": 1797841843207
+    },
+    "sugg|code": {
+      "v": {
+        "at": 1797846099549,
+        "n": 39,
+        "s": 137.673,
+        "t": "For example, the most familiar ones like Claude Code and Codex... There are",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|command": {
+      "v": {
+        "at": 1797846099549,
+        "n": 39,
+        "s": 463.353,
+        "t": "open a terminal to run commands, and",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|daily": {
+      "v": {
+        "at": 1797846099549,
+        "n": 38,
+        "s": 31.78,
+        "t": "and all the practical scenarios in my daily work of Gemini,",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|directly": {
+      "v": {
+        "at": 1797846099549,
+        "n": 45,
+        "s": 388.693,
+        "t": "Gemini, we can directly interact with it on the web,",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|gemini": {
+      "v": {
+        "at": 1797846099549,
+        "n": 115,
+        "s": 19.96,
+        "t": "is the Google Gemini fourth-generation model, which has recently become a hot topic in the AI technology circle. In",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|google": {
+      "v": {
+        "at": 1797846099549,
+        "n": 34,
+        "s": 19.96,
+        "t": "is the Google Gemini fourth-generation model, which has recently become a hot topic in the AI technology circle. In",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|investment": {
+      "v": {
+        "at": 1797846099549,
+        "n": 34,
+        "s": 63.44,
+        "t": "data analysis and news monitoring related to my personal investments.",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|project": {
+      "v": {
+        "at": 1797846099549,
+        "n": 45,
+        "s": 772.227,
+        "t": "but rather choose to create a conversation in the corresponding project",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|rule": {
+      "v": {
+        "at": 1797846099549,
+        "n": 40,
+        "s": 1329.04,
+        "t": "Clicking on it reveals my original global rules file",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|task": {
+      "v": {
+        "at": 1797846099549,
+        "n": 52,
+        "s": 207.233,
+        "t": "simple tasks,",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|website": {
+      "v": {
+        "at": 1797846099549,
+        "n": 38,
+        "s": 60.64,
+        "t": "personal website development,",
+        "v": "3pZUROFBjbE"
+      },
+      "at": 1797846103702
+    },
+    "sugg|busy": {
+      "v": {
+        "at": 1797854682861,
+        "n": 9,
+        "s": 224.592,
+        "t": "just biking through one of the busier streets",
+        "v": "dwbHAdauKpg"
+      },
+      "at": 1797854686986
+    },
+    "sugg|chilie": {
+      "v": {
+        "at": 1797854682861,
+        "n": 8,
+        "s": 130.892,
+        "t": "and dried red chilies. Oh, look at that. That's",
+        "v": "dwbHAdauKpg"
+      },
+      "at": 1797854686986
+    },
+    "sugg|lunch": {
+      "v": {
+        "at": 1797854682861,
+        "n": 6,
+        "s": 16,
+        "t": "any good. Let's go see. And we're eating all the way from midnight until lunch",
+        "v": "dwbHAdauKpg"
+      },
+      "at": 1797854686986
+    },
+    "sugg|oil": {
+      "v": {
+        "at": 1797854682861,
+        "n": 6,
+        "s": 112.8,
+        "t": "Oh, and this is mine here. Oh, and look at this. Just added in chili oil,",
+        "v": "dwbHAdauKpg"
+      },
+      "at": 1797854686986
+    },
+    "sugg|pork": {
+      "v": {
+        "at": 1797854682861,
+        "n": 21,
+        "s": 612.298,
+        "t": "pork trotter gravy. I think it's served with rice. You can also get noodles. And",
+        "v": "dwbHAdauKpg"
+      },
+      "at": 1797854686986
+    },
+    "sugg|spicy": {
+      "v": {
+        "at": 1797854682861,
+        "n": 22,
+        "s": 96,
+        "t": "Oh, I ordered extra spicy. And I think is a pearl fish.",
+        "v": "dwbHAdauKpg"
+      },
+      "at": 1797854686986
+    },
+    "sugg|tofu": {
+      "v": {
+        "at": 1797854682861,
+        "n": 9,
+        "s": 154.392,
+        "t": "black tofu to this now. It's going to be super aromatic. You",
+        "v": "dwbHAdauKpg"
+      },
+      "at": 1797854686986
+    },
+    "sugg|add": {
+      "v": {
+        "at": 1797855481656,
+        "n": 6,
+        "s": 290.258,
+        "t": "The smoked flakes sprinkled on top add aroma to the whole avocado dish and",
+        "v": "F110wRAehGs"
+      },
+      "at": 1797855485811
+    },
+    "sugg|dessert": {
+      "v": {
+        "at": 1797855481656,
+        "n": 8,
+        "s": 8.246,
+        "t": "humble cacao fruit into a whole table of desserts.",
+        "v": "F110wRAehGs"
+      },
+      "at": 1797855485811
+    },
+    "sugg|entire": {
+      "v": {
+        "at": 1797855481656,
+        "n": 5,
+        "s": 181.028,
+        "t": "This first dish is called Black Rock. And the entire elevation is located at",
+        "v": "F110wRAehGs"
+      },
+      "at": 1797855485811
+    },
+    "sugg|fruit": {
+      "v": {
+        "at": 1797855481656,
+        "n": 19,
+        "s": 8.246,
+        "t": "humble cacao fruit into a whole table of desserts.",
+        "v": "F110wRAehGs"
+      },
+      "at": 1797855485811
+    },
+    "sugg|meat": {
+      "v": {
+        "at": 1797855481656,
+        "n": 6,
+        "s": 190.265,
+        "t": "crab meat, sautéed, so refined, my goodness.",
+        "v": "F110wRAehGs"
+      },
+      "at": 1797855485811
+    },
+    "sugg|meter": {
+      "v": {
+        "at": 1797855481656,
+        "n": 12,
+        "s": 146.399,
+        "t": "ranging from negative 15 meters to 4,200 meters. The ingredients used throughout",
+        "v": "F110wRAehGs"
+      },
+      "at": 1797855485811
+    },
+    "sugg|peru": {
+      "v": {
+        "at": 1797855481656,
+        "n": 14,
+        "s": 21.289,
+        "t": "air to get here. In today’s video, I’ll take you to Peru",
+        "v": "F110wRAehGs"
+      },
+      "at": 1797855485811
+    },
+    "sugg|south": {
+      "v": {
+        "at": 1797855481656,
+        "n": 5,
+        "s": 26.254,
+        "t": "in South America to see what this world’s best restaurant is all about.",
+        "v": "F110wRAehGs"
+      },
+      "at": 1797855485811
+    },
+    "sugg|texture": {
+      "v": {
+        "at": 1797855481656,
+        "n": 6,
+        "s": 524.547,
+        "t": "that kind of texture. I never imagined one day I'd use the phrase “from south",
+        "v": "F110wRAehGs"
+      },
+      "at": 1797855485811
+    },
+    "sugg|begin": {
+      "v": {
+        "at": 1797855491470,
+        "n": 3,
+        "s": 880.639,
+        "t": "and shows begin to gather momentum. Each village usually has one or two favorite",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|festivities": {
+      "v": {
+        "at": 1797855491470,
+        "n": 3,
+        "s": 203.68,
+        "t": "of good food for the festivities that will last for 15 days from new moon to",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|foreign": {
+      "v": {
+        "at": 1797855491470,
+        "n": 3,
+        "s": 350.479,
+        "t": "Foreign",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|heat": {
+      "v": {
+        "at": 1797855491470,
+        "n": 48,
+        "s": 37.2,
+        "t": "Heat. Heat. [music]",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|honor": {
+      "v": {
+        "at": 1797855491470,
+        "n": 2,
+        "s": 336.24,
+        "t": "New Year's is closely tied to the honoring of ancestors.",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|moon": {
+      "v": {
+        "at": 1797855491470,
+        "n": 7,
+        "s": 168.48,
+        "t": "moon. It comes near the end of the winter. By now, a year's hard work has",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|parade": {
+      "v": {
+        "at": 1797855491470,
+        "n": 3,
+        "s": 876.88,
+        "t": "As the days move closer to the full moon, the traditional New Year parades",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|performance": {
+      "v": {
+        "at": 1797855491470,
+        "n": 3,
+        "s": 1234.32,
+        "t": "performances were meant to entertain the gods and maintain cosmic harmony. The",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|tie": {
+      "v": {
+        "at": 1797855491470,
+        "n": 3,
+        "s": 213.44,
+        "t": "turning point in all financial affairs. It is the time to reaffirm family ties.",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|verse": {
+      "v": {
+        "at": 1797855491470,
+        "n": 3,
+        "s": 265.199,
+        "t": "Before New Year's Day, people hang pairs of verses on their doorways. These",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
+    },
+    "sugg|yellow": {
+      "v": {
+        "at": 1797855491470,
+        "n": 3,
+        "s": 155.519,
+        "t": "China's traditional calendar was shaped by the agricultural cycles of the Yellow",
+        "v": "PrHSQ_zcTMQ"
+      },
+      "at": 1797855495589
     }
   }
 }

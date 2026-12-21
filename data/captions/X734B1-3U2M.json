@@ -1,0 +1,928 @@
+{
+  "v": "X734B1-3U2M",
+  "title": "What’s Inside Rachel’s English Academy? (Quick Tour + $5 Black Friday Deal!)",
+  "author": "Rachel's English",
+  "lang": "en",
+  "tl": "zh-CN",
+  "at": 1797835156631,
+  "cues": [
+    {
+      "s": 0.2,
+      "e": 4.4,
+      "t": "It's Black Friday. This means",
+      "r": "今天是黑色星期五。这意味着"
+    },
+    {
+      "s": 4.4,
+      "e": 9.9,
+      "t": "everybody's rushing to get a deal. A deal on what? This year's hottest trend",
+      "r": "每个人都急于达成协议。达成协议什么？今年最火的流行趋势"
+    },
+    {
+      "s": 9.9,
+      "e": 14,
+      "t": "for kids. What about a gift to yourself? What",
+      "r": "对于孩子们。给自己送什么礼物好呢？什么"
+    },
+    {
+      "s": 14,
+      "e": 19.8,
+      "t": "about a confident, clear, relaxed American English accent?",
+      "r": "关于自信、清晰、轻松的美式英语口音？"
+    },
+    {
+      "s": 19.8,
+      "e": 25.2,
+      "t": "Purchase Rachel's English Academy now at an amazing price. Invest your time and",
+      "r": "现在以惊人的价格购买雷切尔英语学院。投入你的时间和"
+    },
+    {
+      "s": 25.2,
+      "e": 31.3,
+      "t": "training, and your future self gets a brand new voice, effortlessly speaking",
+      "r": "训练，未来的你会拥有全新的声音，毫不费力地说话"
+    },
+    {
+      "s": 31.3,
+      "e": 37,
+      "t": "easy to understand natural English. What would your future self do with this",
+      "r": "易于理解的自然英语。未来的你会用这个做什么"
+    },
+    {
+      "s": 37,
+      "e": 41.1,
+      "t": "gift? My students get promotions at work,",
+      "r": "礼物？我的学生在工作中获得晋升，"
+    },
+    {
+      "s": 41.1,
+      "e": 46.4,
+      "t": "travel to international conferences for the first time, get better jobs, get",
+      "r": "第一次出差参加国际会议，找到更好的工作，获得"
+    },
+    {
+      "s": 46.4,
+      "e": 51.4,
+      "t": "into the schools of their dreams. Speak English with total confidence.",
+      "r": "进入他们梦想的学校。充满自信地说英语。"
+    },
+    {
+      "s": 51.4,
+      "e": 56.2,
+      "t": "It's possible for you, no matter where you are now, no matter what you've",
+      "r": "这对你来说都是可能的，无论你现在在哪里，无论你曾经经历过什么"
+    },
+    {
+      "s": 56.2,
+      "e": 59.8,
+      "t": "already tried. Right now, during Black Friday, we're",
+      "r": "已经尝试过了。现在，在黑色星期五期间，我们"
+    },
+    {
+      "s": 59.8,
+      "e": 65.4,
+      "t": "having our 10th anniversary sale. We've helped over 50,000 students reach their",
+      "r": "我们正在举办十周年纪念促销活动。我们已经帮助超过 50,000 名学生实现了他们的目标"
+    },
+    {
+      "s": 65.4,
+      "e": 70,
+      "t": "English speaking goals, and we can help you, too. Get started for as little as",
+      "r": "英语口语目标，我们也可以帮助您。仅需最少的费用即可开始使用"
+    },
+    {
+      "s": 70,
+      "e": 75.6,
+      "t": "$5 for your first month with the training program that will help you step",
+      "r": "第一个月 5 美元的培训计划将帮助您迈出步伐"
+    },
+    {
+      "s": 75.6,
+      "e": 80.5,
+      "t": "out of the voice of your native language and develop a totally new way to speak",
+      "r": "摆脱母语的声音并开发一种全新的说话方式"
+    },
+    {
+      "s": 80.5,
+      "e": 83.8,
+      "t": "English. I want you to know exactly what you're",
+      "r": "英语。我想让你清楚地知道你是什么"
+    },
+    {
+      "s": 83.8,
+      "e": 87,
+      "t": "going to get when you sign up for Rachel's English Academy and start the",
+      "r": "当您注册 Rachel's English Academy 并开始"
+    },
+    {
+      "s": 87,
+      "e": 91.9,
+      "t": "work. So I'm going to show you what your first few days in the Academy will look",
+      "r": "工作。所以我将向您展示您在学院的头几天会是什么样子"
+    },
+    {
+      "s": 91.9,
+      "e": 97.8,
+      "t": "like. We have a Hollywood course where we take scenes from movies and TV and do",
+      "r": "喜欢。我们有一个好莱坞课程，我们从电影和电视中拍摄场景并做"
+    },
+    {
+      "s": 97.8,
+      "e": 103.1,
+      "t": "a full pronunciation analysis. Doing analyses like these will really help",
+      "r": "完整的发音分析。进行这样的分析确实会有帮助"
+    },
+    {
+      "s": 103.1,
+      "e": 108,
+      "t": "your listening comprehension and your accent. But the videos are passive",
+      "r": "你的听力理解能力和你的口音。但视频是被动的"
+    },
+    {
+      "s": 108,
+      "e": 113.1,
+      "t": "learning. Every lesson also comes with an audio soundboard. The audio",
+      "r": "学习。每节课还配有音频音板。音频"
+    },
+    {
+      "s": 113.1,
+      "e": 117.5,
+      "t": "soundboard is where you go from passive learning to active learning.",
+      "r": "音板是您从被动学习转向主动学习的地方。"
+    },
+    {
+      "s": 117.5,
+      "e": 120.29,
+      "t": "Real legend. All the audio is",
+      "r": "真正的传奇。所有音频都是"
+    },
+    {
+      "s": 120.29,
+      "e": 125.19,
+      "t": "regular pace or slow motion. Real legend.",
+      "r": "常规节奏或慢动作。真正的传奇。"
+    },
+    {
+      "s": 125.19,
+      "e": 130.49,
+      "t": "To help you hear the connection between words and the up down shape of stress.",
+      "r": "帮助您听清单词与重音上下形状之间的联系。"
+    },
+    {
+      "s": 130.49,
+      "e": 135.29,
+      "t": "The active learning involved in these audio sound boards and the downloadable",
+      "r": "这些音频音板和可下载的内容涉及主动学习"
+    },
+    {
+      "s": 135.29,
+      "e": 140.39,
+      "t": "audio is what lets you work these components of the American accent into",
+      "r": "音频可以让您将美国口音的这些成分融入其中"
+    },
+    {
+      "s": 140.39,
+      "e": 145.49,
+      "t": "your own English speaking habit. You can download the audio to listen to while",
+      "r": "你自己的英语口语习惯。您可以下载音频来收听"
+    },
+    {
+      "s": 145.49,
+      "e": 149.99,
+      "t": "you're in the car, commuting to work, whatever. We have over a hundred",
+      "r": "你在车里，上下班，无论如何。我们有一百多个"
+    },
+    {
+      "s": 149.99,
+      "e": 154.19,
+      "t": "different analysis videos and they're not just from Hollywood. They're also",
+      "r": "不同的分析视频，它们不仅仅来自好莱坞。他们也是"
+    },
+    {
+      "s": 154.19,
+      "e": 159.69,
+      "t": "from my own life, like here where I'm working with my dad on installing some",
+      "r": "来自我自己的生活，就像在这里，我正在和我爸爸一起安装一些"
+    },
+    {
+      "s": 159.69,
+      "e": 165.09,
+      "t": "blinds. And again, every single video comes with audio.",
+      "r": "百叶窗。再说一遍，每个视频都带有音频。"
+    },
+    {
+      "s": 165.09,
+      "e": 170.19,
+      "t": "I think I think broken down into small bits.",
+      "r": "我想我的想法被分解成小块。"
+    },
+    {
+      "s": 170.19,
+      "e": 173.39,
+      "t": "Each one of each one of",
+      "r": "每一项每一项"
+    },
+    {
+      "s": 173.39,
+      "e": 179.79,
+      "t": "So you can really focus on a micro skill at a time and build the foundation you",
+      "r": "因此，您可以一次真正专注于一项微观技能，并为您打下基础"
+    },
+    {
+      "s": 179.79,
+      "e": 184.09,
+      "t": "need to change your habit and speak English effortlessly.",
+      "r": "需要改变你的习惯并毫不费力地说英语。"
+    },
+    {
+      "s": 184.09,
+      "e": 187.69,
+      "t": "Each one of these is I think each one of these is between one and two inches",
+      "r": "我认为每一个都在一到两英寸之间"
+    },
+    {
+      "s": 187.69,
+      "e": 190.79,
+      "t": "wider than the window. If I just gave you this sentence,",
+      "r": "比窗户还宽。如果我只是给你这句话"
+    },
+    {
+      "s": 190.79,
+      "e": 195.29,
+      "t": "honestly, it would be too much to work with it once to really accurately",
+      "r": "老实说，要真正准确地使用它一次就太多了"
+    },
+    {
+      "s": 195.29,
+      "e": 199.29,
+      "t": "imitate. That's why it's also broken up. I think",
+      "r": "模拟。这也是为什么它也被打破的原因。我认为"
+    },
+    {
+      "s": 199.29,
+      "e": 202.09,
+      "t": "each one of each one of these is",
+      "r": "其中每一项都是"
+    },
+    {
+      "s": 202.09,
+      "e": 207.09,
+      "t": "So that you can really focus and gain mastery. But it's not just about",
+      "r": "这样你才能真正集中注意力并掌握。但这不仅仅是关于"
+    },
+    {
+      "s": 207.09,
+      "e": 212.19,
+      "t": "conversation. Rachel's English Academy has so many courses that cover every",
+      "r": "对话。雷切尔英语学院有很多课程，涵盖了各个方面"
+    },
+    {
+      "s": 212.19,
+      "e": 217.29,
+      "t": "topic like sounds. For each sound, you get a video",
+      "r": "主题之类的声音。对于每个声音，您都会获得一个视频"
+    },
+    {
+      "s": 217.29,
+      "e": 221.09,
+      "t": "explaining the sound or the sounds you're comparing.",
+      "r": "解释声音或您正在比较的声音。"
+    },
+    {
+      "s": 221.09,
+      "e": 226.19,
+      "t": "And then, most importantly, you get the sound boards.",
+      "r": "然后，最重要的是，你得到了音板。"
+    },
+    {
+      "s": 226.19,
+      "e": 232.79,
+      "t": "This is where you can drill new sounds into your voice. Apple, aloe.",
+      "r": "您可以在此处将新的声音融入您的声音中。苹果、芦荟。"
+    },
+    {
+      "s": 232.79,
+      "e": 237.49,
+      "t": "Apt. Every single vowel and diphthong sound",
+      "r": "易于。每个元音和双元音"
+    },
+    {
+      "s": 237.49,
+      "e": 242.19,
+      "t": "in American English is included. And a A of these come with minimal pair sound",
+      "r": "包括美式英语。其中 A 具有最小的配对声音"
+    },
+    {
+      "s": 242.19,
+      "e": 246.69,
+      "t": "boards, because similar words can be so tricky.",
+      "r": "板，因为相似的单词可能会很棘手。"
+    },
+    {
+      "s": 246.69,
+      "e": 251.59,
+      "t": "Been. Bean. But expose yourself to the audio",
+      "r": "到过。豆。但让自己接触音频"
+    },
+    {
+      "s": 251.59,
+      "e": 256.99,
+      "t": "long enough, and these words will become really easy to distinguish. And of",
+      "r": "时间足够长，这些词就会变得很容易区分。和的"
+    },
+    {
+      "s": 256.99,
+      "e": 261.89,
+      "t": "course, the consonants course also covers every consonant sound in American",
+      "r": "当然，辅音课程还涵盖了美语中的每一个辅音"
+    },
+    {
+      "s": 261.89,
+      "e": 266.99,
+      "t": "English. Not just how to make the sounds, but audio to drill with them.",
+      "r": "英语。不仅仅是如何发出声音，还有用于练习的音频。"
+    },
+    {
+      "s": 266.99,
+      "e": 270.89,
+      "t": "I'll make sure you know the difference between the different kinds of T",
+      "r": "我会确保您了解不同类型 T 之间的区别"
+    },
+    {
+      "s": 270.89,
+      "e": 275.99,
+      "t": "pronunciations. But sounds are only a small part of the American accent. We",
+      "r": "发音。但声音只是美国口音的一小部分。我们"
+    },
+    {
+      "s": 275.99,
+      "e": 281.89,
+      "t": "also have courses on stress and linking. I want to make sure you sound natural",
+      "r": "还有关于压力和联系的课程。我想确保你听起来自然"
+    },
+    {
+      "s": 281.89,
+      "e": 287.59,
+      "t": "with the music of American English. We have a live class replay course. Here",
+      "r": "伴随着美式英语的音乐。我们有现场课程重播课程。这里"
+    },
+    {
+      "s": 287.59,
+      "e": 293.49,
+      "t": "you can search by your native language and find all the different times that I",
+      "r": "你可以用你的母语搜索，找到我说的所有不同时间"
+    },
+    {
+      "s": 293.49,
+      "e": 298.99,
+      "t": "have worked with a student who has your same native language.",
+      "r": "与一位与您母语相同的学生一起工作。"
+    },
+    {
+      "s": 298.99,
+      "e": 303.49,
+      "t": "Watching these lessons can really help you understand what to tweak. Another",
+      "r": "观看这些课程确实可以帮助您了解需要调整的内容。其他"
+    },
+    {
+      "s": 303.49,
+      "e": 308.99,
+      "t": "extremely important part of the American accent is placement, and we go in depth",
+      "r": "美国口音极其重要的部分是发音位置，我们将深入探讨"
+    },
+    {
+      "s": 308.99,
+      "e": 313.89,
+      "t": "here in the first three units of the daily plan. In these first three units,",
+      "r": "这是每日计划的前三个单元。在这前三个单元中，"
+    },
+    {
+      "s": 313.89,
+      "e": 318.19,
+      "t": "you'll learn about your anatomy and how you can relax your neck to get a more",
+      "r": "您将了解您的解剖结构以及如何放松颈部以获得更多"
+    },
+    {
+      "s": 318.19,
+      "e": 323.59,
+      "t": "natural sound. Placement makes a huge difference in your overall sound. Look",
+      "r": "自然的声音。放置位置会对您的整体声音产生巨大影响。看"
+    },
+    {
+      "s": 323.59,
+      "e": 328.29,
+      "t": "at this student, Sean, who is able to really change his placement.",
+      "r": "这位学生肖恩（Sean）能够真正改变他的安置。"
+    },
+    {
+      "s": 328.29,
+      "e": 331.29,
+      "t": "Hello everybody. My name is Sean. So today I'd like to make a free talk video",
+      "r": "大家好。我叫肖恩。所以今天我想制作一个免费谈话视频"
+    },
+    {
+      "s": 331.29,
+      "e": 335.19,
+      "t": "by using the random question generator. And this is after several weeks of",
+      "r": "通过使用随机问题生成器。这是几周后的事"
+    },
+    {
+      "s": 335.19,
+      "e": 339.09,
+      "t": "focusing on pitch and placement. Hello everybody. My name is Sean. So",
+      "r": "专注于音高和位置。大家好。我叫肖恩。所以"
+    },
+    {
+      "s": 339.09,
+      "e": 343.19,
+      "t": "today I'm going to do a free talk video by using the random question generator.",
+      "r": "今天我将使用随机问题生成器制作一个免费谈话视频。"
+    },
+    {
+      "s": 343.19,
+      "e": 348.09,
+      "t": "His placement is so different, so much lower and so much more natural for",
+      "r": "他的位置是如此不同，如此低，如此自然"
+    },
+    {
+      "s": 348.09,
+      "e": 353.29,
+      "t": "American English after four weeks of working on his placement in the academy.",
+      "r": "在学院进行了四个星期的安置后，他开始学习美式英语。"
+    },
+    {
+      "s": 353.29,
+      "e": 357.59,
+      "t": "Whenever we're studying something specific about the accent, like how",
+      "r": "每当我们研究有关口音的具体内容时，例如"
+    },
+    {
+      "s": 357.59,
+      "e": 363.79,
+      "t": "Americans use the phrase gotta instead of got to, I'll I'll you an exposure",
+      "r": "美国人使用“gotta”而不是“got to”，I'll I'll you an Exposure"
+    },
+    {
+      "s": 363.79,
+      "e": 367.39,
+      "t": "video that gives you lots of different examples.",
+      "r": "视频为您提供了许多不同的示例。"
+    },
+    {
+      "s": 367.39,
+      "e": 370.89,
+      "t": "Got to be out by the end of the month. It's got to be the whole enchilada in",
+      "r": "月底就得出去了它必须是整个辣酱玉米饼馅"
+    },
+    {
+      "s": 370.89,
+      "e": 373.5,
+      "t": "one shot. There's got to be someone else you can",
+      "r": "一枪。一定还有其他人可以帮助你"
+    },
+    {
+      "s": 373.5,
+      "e": 376.3,
+      "t": "use. You've got to be segment.",
+      "r": "使用。你必须分段。"
+    },
+    {
+      "s": 376.3,
+      "e": 381.6,
+      "t": "But before you dive into all the courses we have or the daily plan, I do ask",
+      "r": "但在您深入了解我们的所有课程或每日计划之前，我确实要问一下"
+    },
+    {
+      "s": 381.6,
+      "e": 387.1,
+      "t": "students to start with essentials. It's four modules long. It takes five to six",
+      "r": "学生从要点开始。它有四个模块长。需要五到六次"
+    },
+    {
+      "s": 387.1,
+      "e": 392.39,
+      "t": "weeks, and this is where you really learn how the method will work to change",
+      "r": "几周，这是您真正了解该方法如何发挥作用的地方"
+    },
+    {
+      "s": 392.39,
+      "e": 398.3,
+      "t": "your physical habits. Every video teaches you exactly what we're doing and",
+      "r": "你的身体习惯。每个视频都会准确地告诉您我们正在做什么以及"
+    },
+    {
+      "s": 398.3,
+      "e": 405.69,
+      "t": "why. Not just what the method is, but how and why it will transform the way",
+      "r": "为什么。不仅仅是方法是什么，而是它将如何以及为何改变方式"
+    },
+    {
+      "s": 405.69,
+      "e": 411.69,
+      "t": "you speak. So essentials shows you how this academy will work for you. After",
+      "r": "你说话。 So Essentials 向您展示了这所学院将如何为您服务。后"
+    },
+    {
+      "s": 411.69,
+      "e": 415.5,
+      "t": "that, you choose if you want to work through the daily plan for a",
+      "r": "您可以选择是否要完成每日计划"
+    },
+    {
+      "s": 415.5,
+      "e": 420.3,
+      "t": "step-by-step guide on all of the different components of the American",
+      "r": "关于美国所有不同组成部分的分步指南"
+    },
+    {
+      "s": 420.3,
+      "e": 425.69,
+      "t": "accent, or you go to the courses and you pick the topics that interest you,",
+      "r": "口音，或者你去参加课程并选择你感兴趣的主题，"
+    },
+    {
+      "s": 425.69,
+      "e": 430.6,
+      "t": "particular sounds or conversation practice. Everybody who buys a",
+      "r": "特定的声音或对话练习。每个购买的人"
+    },
+    {
+      "s": 430.6,
+      "e": 435.5,
+      "t": "subscription also gets access to the Rachel's English Academy community. You",
+      "r": "订阅还可以访问 Rachel's English Academy 社区。你"
+    },
+    {
+      "s": 435.5,
+      "e": 440.6,
+      "t": "can introduce yourself here, and you can meet other students to become practice",
+      "r": "可以在这里自我介绍，并且可以结识其他同学进行练习"
+    },
+    {
+      "s": 440.6,
+      "e": 445.19,
+      "t": "partners with. One of the really important parts of the community is our",
+      "r": "合作伙伴与.社区真正重要的部分之一是我们"
+    },
+    {
+      "s": 445.19,
+      "e": 451.5,
+      "t": "live events. So we have drop-in hours at least once a week where you can meet",
+      "r": "现场活动。因此，我们每周至少有一次拜访时间，您可以在那里见面"
+    },
+    {
+      "s": 451.5,
+      "e": 456,
+      "t": "with a Rachel's English teacher and ask your questions. So if you ever feel",
+      "r": "与雷切尔的英语老师交谈并提出问题。所以如果你曾经觉得"
+    },
+    {
+      "s": 456,
+      "e": 462.5,
+      "t": "stuck or unsure in your journey, come to a drop-in hour and ask one of our expert",
+      "r": "在您的旅程中遇到困难或不确定，请随时前来询问我们的专家"
+    },
+    {
+      "s": 462.5,
+      "e": 466.89,
+      "t": "teachers. We also have conversation workshops where you can come and",
+      "r": "老师们。我们还举办对话研讨会，您可以参加"
+    },
+    {
+      "s": 466.89,
+      "e": 472.1,
+      "t": "practice speaking with other students supervised by a teacher. And there are",
+      "r": "在老师的监督下与其他学生练习口语。还有"
+    },
+    {
+      "s": 472.1,
+      "e": 477.19,
+      "t": "also monthly live classes with me. I hope to see you there. Between the",
+      "r": "每月还和我一起现场上课。我希望在那里见到你。之间"
+    },
+    {
+      "s": 477.19,
+      "e": 483.19,
+      "t": "courses, exercises, training, the method, and the support you get in the",
+      "r": "课程、练习、培训、方法以及您获得的支持"
+    },
+    {
+      "s": 483.19,
+      "e": 489.9,
+      "t": "community, you will be unstoppable on your journey to not just understand the",
+      "r": "社区，您将在您的旅程中势不可挡，而不仅仅是了解"
+    },
+    {
+      "s": 489.9,
+      "e": 495.1,
+      "t": "American accent more, but to change your own habit of speaking, to embody that",
+      "r": "美国口音较多，但要改变自己说话的习惯，体现这一点"
+    },
+    {
+      "s": 495.1,
+      "e": 501.2,
+      "t": "American sound and feel more confident as you speak. This Academy, this method,",
+      "r": "美国语听起来更自信，说话时感觉更自信。这个学院，这个方法，"
+    },
+    {
+      "s": 501.2,
+      "e": 507.6,
+      "t": "the community, all of this really works. You've tried things before, Elsa Speak,",
+      "r": "社区，所有这一切都确实有效。你以前尝试过一些事情，艾尔莎说，"
+    },
+    {
+      "s": 507.6,
+      "e": 513.7,
+      "t": "Bold Voice, private tutors, other online courses. None of it got you where you",
+      "r": "Bold Voice、私人导师、其他在线课程。这些都没有让你到达你想要的地方"
+    },
+    {
+      "s": 513.7,
+      "e": 519.9,
+      "t": "want to be because none of it broke the American accent down into micro skills",
+      "r": "想要成为，因为它们都没有将美国口音分解为微观技能"
+    },
+    {
+      "s": 519.9,
+      "e": 526,
+      "t": "and gave you enough structured training, deliberate practice to lock it in.",
+      "r": "并给你足够的结构化训练和刻意练习来锁定它。"
+    },
+    {
+      "s": 526,
+      "e": 529.7,
+      "t": "We're building a physical habit here. You're not learning things with your",
+      "r": "我们正在这里养成一种身体习惯。你不是用自己的方式学习东西"
+    },
+    {
+      "s": 529.7,
+      "e": 535.1,
+      "t": "head about the accent. You're training it into the core of your voice, and my",
+      "r": "关注口音。你正在把它训练成你声音的核心，而我的"
+    },
+    {
+      "s": 535.1,
+      "e": 541,
+      "t": "background as an opera singer helped me develop a method that will not fail you.",
+      "r": "歌剧演员的背景帮助我开发了一种不会让你失望的方法。"
+    },
+    {
+      "s": 541,
+      "e": 547.1,
+      "t": "We have people from healthcare, doctors, nurses, other hospital staff.",
+      "r": "我们有来自医疗保健、医生、护士和其他医院工作人员的人员。"
+    },
+    {
+      "s": 547.1,
+      "e": 553.1,
+      "t": "We have people who work in the service industry, hotels, casinos, restaurants.",
+      "r": "我们有在服务业、酒店、赌场、餐馆工作的人。"
+    },
+    {
+      "s": 553.1,
+      "e": 558.2,
+      "t": "We have people who run their own businesses as consultants, coaches,",
+      "r": "我们有一些人以顾问、教练的身份经营自己的企业，"
+    },
+    {
+      "s": 558.2,
+      "e": 562.7,
+      "t": "speaking English with clients every day. We have people doing interesting",
+      "r": "每天和客户说英语。我们有人在做有趣的事情"
+    },
+    {
+      "s": 562.7,
+      "e": 569,
+      "t": "research and people who live in the US and just want to sound more American.",
+      "r": "研究人员和居住在美国并且只是想让自己听起来更美国人的人。"
+    },
+    {
+      "s": 569,
+      "e": 573.4,
+      "t": "We have students from all over the world, over a hundred countries,",
+      "r": "我们有来自世界各地、一百多个国家的学生，"
+    },
+    {
+      "s": 573.4,
+      "e": 579.5,
+      "t": "speaking almost as many languages. This method works for everyone.",
+      "r": "说几乎同样多的语言。这个方法对每个人都有效。"
+    },
+    {
+      "s": 579.5,
+      "e": 583.9,
+      "t": "Here's what past and present Rachel's English students have had to say.",
+      "r": "以下是雷切尔过去和现在的英语学生的评价。"
+    },
+    {
+      "s": 583.9,
+      "e": 588.5,
+      "t": "Hi. Well, my experience in the Academy, I feel like my placement is better and I",
+      "r": "你好。嗯，我在学院的经历，我觉得我的位置更好，而且我"
+    },
+    {
+      "s": 588.5,
+      "e": 593.4,
+      "t": "understand better. I'm still working on my placement, but yeah, I think with",
+      "r": "更好地理解。我仍在努力安排我的工作，但是，是的，我认为"
+    },
+    {
+      "s": 593.4,
+      "e": 599.6,
+      "t": "practice and feedback and all the things that they have in the Academy, you can",
+      "r": "练习和反馈以及他们在学院里拥有的所有东西，你可以"
+    },
+    {
+      "s": 599.6,
+      "e": 604.6,
+      "t": "achieve the goals that you want. The Academy is amazing. The resources that",
+      "r": "实现您想要的目标。学院很棒。的资源"
+    },
+    {
+      "s": 604.6,
+      "e": 609.1,
+      "t": "they have are amazing and you can focus in the things that you want. The",
+      "r": "他们拥有令人惊叹的功能，您可以专注于您想要的事情。这"
+    },
+    {
+      "s": 609.1,
+      "e": 613.5,
+      "t": "dropping hours are amazing. So yeah, I will say the academy is amazing. I love",
+      "r": "下降的时间是惊人的。所以是的，我会说这所学院很棒。我爱"
+    },
+    {
+      "s": 613.5,
+      "e": 618.7,
+      "t": "the academy. I I love the teachers. I love the resources. It's just amazing.",
+      "r": "学院。我我爱老师们。我喜欢这些资源。这真是太棒了。"
+    },
+    {
+      "s": 618.7,
+      "e": 622.1,
+      "t": "In a few months, you could be saying this too.",
+      "r": "几个月后，你也可能会这么说。"
+    },
+    {
+      "s": 622.1,
+      "e": 626.4,
+      "t": "My experience with Rachel English Academy is like great to be frank. Like",
+      "r": "坦白说，我在雷切尔英语学院的经历非常棒。喜欢"
+    },
+    {
+      "s": 626.4,
+      "e": 630.7,
+      "t": "everything was great. Teachers were great. Like the feedback I received was",
+      "r": "一切都很棒。老师们都很棒。就像我收到的反馈是"
+    },
+    {
+      "s": 630.7,
+      "e": 635.1,
+      "t": "great. If anyone watching out there and want to learn how to get better at their",
+      "r": "伟大的。如果有人关注并想学习如何提高自己的水平"
+    },
+    {
+      "s": 635.1,
+      "e": 640.3,
+      "t": "accent, this is the place to learn that. After joining this academy, things",
+      "r": "口音，这是学习的地方。加入这个学院之后，事情"
+    },
+    {
+      "s": 640.3,
+      "e": 646.3,
+      "t": "started changing for me. Every day I practice little bit. I can see",
+      "r": "开始为我改变。我每天都会练习一点点。我可以看到"
+    },
+    {
+      "s": 646.3,
+      "e": 654.3,
+      "t": "improvement. My pronunciation more clear and I feel more confident when I speak.",
+      "r": "改进。我的发音更加清晰，说话时也更加自信。"
+    },
+    {
+      "s": 654.3,
+      "e": 662.2,
+      "t": "I can really enjoying this journey. I can see my progress. I believe one day I",
+      "r": "我真的很享受这个旅程。我可以看到我的进步。我相信有一天我"
+    },
+    {
+      "s": 662.2,
+      "e": 667.9,
+      "t": "will speak as well as native people. How wonderful.",
+      "r": "会像当地人一样说话。多么美妙啊。"
+    },
+    {
+      "s": 667.9,
+      "e": 674,
+      "t": "Hi guys. I'm Mirko. I've been in the academy for 3 weeks. I'm happy because I",
+      "r": "嗨，大家好。我是米尔科。我已经在学院呆了三个星期了。我很高兴因为我"
+    },
+    {
+      "s": 674,
+      "e": 678.8,
+      "t": "think I'm beginning to understand the music of English. I exercise every day",
+      "r": "我想我开始理解英语音乐了。我每天都锻炼"
+    },
+    {
+      "s": 678.8,
+      "e": 683.5,
+      "t": "with the sound bar and I think it's the best way to improve my pronunciation.",
+      "r": "使用条形音箱，我认为这是提高发音的最佳方法。"
+    },
+    {
+      "s": 683.5,
+      "e": 687.2,
+      "t": "Hi everyone. It's Beatrice. Want to share with you my experience here in the",
+      "r": "大家好。这是比阿特丽斯。想在这里跟大家分享一下我的经历"
+    },
+    {
+      "s": 687.2,
+      "e": 692.6,
+      "t": "academy. I've been here for 3 weeks now, but I'm loving it. It's amazing. I've",
+      "r": "学院。我已经来这里三个星期了，但我很喜欢这里。太棒了。我已经"
+    },
+    {
+      "s": 692.6,
+      "e": 696.7,
+      "t": "been Rachel's follower for many years, but being in the academy it's a game",
+      "r": "多年来一直是雷切尔的追随者，但在学院里这是一场游戏"
+    },
+    {
+      "s": 696.7,
+      "e": 702,
+      "t": "changer, at least for me. Thank you. This is the kind of change I hope for",
+      "r": "改变者，至少对我来说。谢谢。这就是我所希望的改变"
+    },
+    {
+      "s": 702,
+      "e": 707.8,
+      "t": "all my students. It's possible when you set aside the time to do the training.",
+      "r": "我所有的学生。当您留出时间进行培训时，这是可能的。"
+    },
+    {
+      "s": 707.8,
+      "e": 712.7,
+      "t": "If you've been struggling with your English speaking, it's time to stop.",
+      "r": "如果您一直在英语口语方面遇到困难，那么是时候停下来了。"
+    },
+    {
+      "s": 712.7,
+      "e": 716.6,
+      "t": "With the right method and the right materials, it doesn't have to be a",
+      "r": "有了正确的方法和正确的材料，它不一定是"
+    },
+    {
+      "s": 716.6,
+      "e": 720.7,
+      "t": "struggle. It can actually be a very satisfying",
+      "r": "斗争。它实际上可以是一个非常令人满意的"
+    },
+    {
+      "s": 720.7,
+      "e": 724.7,
+      "t": "journey. Don't get distracted by Black Friday and",
+      "r": "旅行。不要因黑色星期五而分心"
+    },
+    {
+      "s": 724.7,
+      "e": 729.6,
+      "t": "don't get distracted by the Thanksgiving holiday. Sign up today and start",
+      "r": "不要因感恩节假期而分心。今天注册并开始"
+    },
+    {
+      "s": 729.6,
+      "e": 735.5,
+      "t": "changing your life today. I offer a 30 day money-back guarantee.",
+      "r": "今天改变你的生活。我提供 30 天退款保证。"
+    },
+    {
+      "s": 735.5,
+      "e": 739.5,
+      "t": "If you sign up and don't think this method is right for you, just let us",
+      "r": "如果您注册后认为此方法不适合您，请告诉我们"
+    },
+    {
+      "s": 739.5,
+      "e": 745.5,
+      "t": "know. Just request a refund and we can take care of that quickly and easily.",
+      "r": "知道。只需申请退款，我们就能快速轻松地处理。"
+    },
+    {
+      "s": 745.5,
+      "e": 750.4,
+      "t": "There's no better time than now. And to be honest, I'm excited for you. I'm",
+      "r": "没有比现在更好的时机了。说实话，我为你感到兴奋。我是"
+    },
+    {
+      "s": 750.4,
+      "e": 756.1,
+      "t": "excited for your transformation. Commit the time, transform your voice and your",
+      "r": "为你的转变感到兴奋。投入时间，改变你的声音和你的"
+    },
+    {
+      "s": 756.1,
+      "e": 760.3,
+      "t": "future. rachelsenglishacademy.com",
+      "r": "未来。 rachelsenglishacademy.com"
+    }
+  ]
+}

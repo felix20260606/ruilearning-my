@@ -1,0 +1,1606 @@
+{
+  "v": "dwbHAdauKpg",
+  "title": "I Tried 3am Street Food in China",
+  "author": "The Food Ranger",
+  "lang": "en",
+  "tl": "zh-CN",
+  "at": 1797854732294,
+  "cues": [
+    {
+      "s": 0,
+      "e": 5,
+      "t": "Good morning from China. It is 3:28 in the morning, and there's still people",
+      "r": "来自中国的早上好。凌晨3点28分了，人还是很多"
+    },
+    {
+      "s": 5,
+      "e": 9.2,
+      "t": "lined up, and the walks are still full of action on these streets. I literally",
+      "r": "排起长队，街道上的步道仍然充满活力。我从字面上"
+    },
+    {
+      "s": 9.2,
+      "e": 12.5,
+      "t": "have no idea what we're going to find today, but that's my mission to see",
+      "r": "不知道我们今天会发现什么，但这就是我的使命"
+    },
+    {
+      "s": 12.5,
+      "e": 16,
+      "t": "what's bringing people out here at 3:00 in the morning and whether the food's",
+      "r": "是什么让人们在凌晨 3:00 来到这里？食物是否美味"
+    },
+    {
+      "s": 16,
+      "e": 20,
+      "t": "any good. Let's go see. And we're eating all the way from midnight until lunch",
+      "r": "有什么好处。我们去看看吧。我们从午夜一直吃到午餐"
+    },
+    {
+      "s": 20,
+      "e": 23.6,
+      "t": "the next day. Let's start. Just exploring the late night deep back",
+      "r": "第二天。让我们开始吧。只是探索深夜深处的背影"
+    },
+    {
+      "s": 23.6,
+      "e": 28.1,
+      "t": "alleys. Look at this guys, in the outskirts of Chengdu. Super deep hidden",
+      "r": "小巷。看看这些家伙，在成都郊区。隐藏超深"
+    },
+    {
+      "s": 28.1,
+      "e": 31.1,
+      "t": "little alley, and apparently there's a famous",
+      "r": "小胡同，显然有一个著名的"
+    },
+    {
+      "s": 31.1,
+      "e": 34.3,
+      "t": "grilled fish joint in this alleyway here. But wait,",
+      "r": "烤鱼店就在这条小巷里。但是等等，"
+    },
+    {
+      "s": 34.3,
+      "e": 37.4,
+      "t": "when you think of grilled fish, you've never seen a grilled fish like this",
+      "r": "当你想到烤鱼时，你从未见过这样的烤鱼"
+    },
+    {
+      "s": 37.4,
+      "e": 41.8,
+      "t": "before cuz in Sichuan they do it completely different. Oh, here we are.",
+      "r": "之前在四川，他们的做法完全不同。哦，我们到了。"
+    },
+    {
+      "s": 41.8,
+      "e": 45.4,
+      "t": "Look at this. This is the station.",
+      "r": "看看这个。这是车站。"
+    },
+    {
+      "s": 80.8,
+      "e": 88.8,
+      "t": "Oh, ginger and garlic. Oh my god. Oh, the is the best.",
+      "r": "哦，姜和大蒜。我的天啊。哦，那是最好的。"
+    },
+    {
+      "s": 90,
+      "e": 93,
+      "t": "Let's see what happens next.",
+      "r": "让我们看看接下来会发生什么。"
+    },
+    {
+      "s": 96,
+      "e": 101.6,
+      "t": "Oh, I ordered extra spicy. And I think is a pearl fish.",
+      "r": "哦，我点了特辣。我认为是珍珠鱼。"
+    },
+    {
+      "s": 101.6,
+      "e": 105,
+      "t": "He's just coating that beautiful oyster sauce on here. Look at",
+      "r": "他只是在这里涂上了漂亮的蚝油。看看"
+    },
+    {
+      "s": 105,
+      "e": 107.2,
+      "t": "that.",
+      "r": "那。"
+    },
+    {
+      "s": 112.8,
+      "e": 115.9,
+      "t": "Oh, and this is mine here. Oh, and look at this. Just added in chili oil,",
+      "r": "哦，这是我的。哦，看看这个。刚刚加入辣椒油，"
+    },
+    {
+      "s": 115.9,
+      "e": 118.8,
+      "t": "garlic, ginger.",
+      "r": "大蒜，生姜。"
+    },
+    {
+      "s": 121.2,
+      "e": 125.99,
+      "t": "Oh, and he's reaching in here for all these ingredients.",
+      "r": "哦，他正伸手去拿所有这些原料。"
+    },
+    {
+      "s": 125.99,
+      "e": 130.89,
+      "t": "That's fermented broad bean paste. Oh, and fresh",
+      "r": "那是发酵的蚕豆酱。哦，还有新鲜的"
+    },
+    {
+      "s": 130.89,
+      "e": 136.89,
+      "t": "and dried red chilies. Oh, look at that. That's",
+      "r": "和干红辣椒。哦，看看那个。那是"
+    },
+    {
+      "s": 136.89,
+      "e": 140.69,
+      "t": "That's hot pot beef fat. Oh my god.",
+      "r": "那是火锅牛油。我的天啊。"
+    },
+    {
+      "s": 140.69,
+      "e": 143.49,
+      "t": "This is insane.",
+      "r": "这太疯狂了。"
+    },
+    {
+      "s": 145.69,
+      "e": 150.29,
+      "t": "Oh my god, he just added in potato, cauliflower, wood ear mushrooms, all the",
+      "r": "天哪，他刚刚加了土豆、花椰菜、木耳，所有的东西"
+    },
+    {
+      "s": 150.29,
+      "e": 154.39,
+      "t": "good stuff. Oh, and there it is. Look at that beautiful wok. He's just adding in",
+      "r": "好东西。哦，就在那里。看看那个漂亮的炒锅。他只是补充一下"
+    },
+    {
+      "s": 154.39,
+      "e": 157.99,
+      "t": "black tofu to this now. It's going to be super aromatic. You",
+      "r": "黑豆腐到现在这个。它会超级芳香。你"
+    },
+    {
+      "s": 157.99,
+      "e": 160.19,
+      "t": "have to see this next step. Look at this.",
+      "r": "必须看到下一步。看看这个。"
+    },
+    {
+      "s": 160.19,
+      "e": 164.49,
+      "t": "Here it comes. Oh, look at that.",
+      "r": "它来了。哦，看看那个。"
+    },
+    {
+      "s": 164.49,
+      "e": 169.19,
+      "t": "That's the grilled fish, Sichuan grilled fish. Oh, and you can see all of the",
+      "r": "那就是烤鱼，四川烤鱼。哦，你还可以看到所有的"
+    },
+    {
+      "s": 169.19,
+      "e": 174.19,
+      "t": "potatoes, cauliflower, dried and fresh red chilies, all of the fermented bean",
+      "r": "土豆，花椰菜，干的和新鲜的红辣椒，所有的发酵豆"
+    },
+    {
+      "s": 174.19,
+      "e": 180.99,
+      "t": "paste and tofu. Oh my god. Can't wait to try that.",
+      "r": "糊和豆腐。我的天啊。迫不及待地想尝试一下。"
+    },
+    {
+      "s": 182.29,
+      "e": 186.69,
+      "t": "Adding a little sesame. Let's go eat it.",
+      "r": "加入少许芝麻。我们去吃吧。"
+    },
+    {
+      "s": 186.89,
+      "e": 190.09,
+      "t": "Oh, and it goes over the coals.",
+      "r": "哦，它太火了。"
+    },
+    {
+      "s": 195.49,
+      "e": 199.99,
+      "t": "Hotpot students here. like",
+      "r": "火锅同学来了喜欢"
+    },
+    {
+      "s": 204.49,
+      "e": 209.79,
+      "t": "Amazing. There it is.",
+      "r": "惊人的。就在那里。"
+    },
+    {
+      "s": 209.79,
+      "e": 212.59,
+      "t": "Wow.",
+      "r": "哇。"
+    },
+    {
+      "s": 215.99,
+      "e": 218.69,
+      "t": "See you. Bye-bye.",
+      "r": "再见。再见。"
+    },
+    {
+      "s": 220.59,
+      "e": 224.59,
+      "t": "Incredible late night grilled fish. Okay, now next up, I'm",
+      "r": "令人难以置信的深夜烤鱼。好吧，现在接下来，我"
+    },
+    {
+      "s": 224.59,
+      "e": 227.89,
+      "t": "just biking through one of the busier streets",
+      "r": "只是骑自行车穿过最繁忙的街道之一"
+    },
+    {
+      "s": 227.89,
+      "e": 233.09,
+      "t": "of Chengdu here and looking for a late night hot pot joint. One of the most",
+      "r": "成都来的，想找一家深夜火锅店。最有之一"
+    },
+    {
+      "s": 233.09,
+      "e": 236.39,
+      "t": "famous dishes from Sichuan, but I want to see",
+      "r": "四川名菜，但我想看看"
+    },
+    {
+      "s": 236.39,
+      "e": 239.99,
+      "t": "what brings people out so late to eat hot pot. Oh my god, this is it here and",
+      "r": "这么晚了怎么会有人出来吃火锅。天哪，就是这里了"
+    },
+    {
+      "s": 239.99,
+      "e": 243.59,
+      "t": "there's still a lineup. So late at night. Tons of people eating",
+      "r": "还有一个阵容。这么晚了。好多人吃饭"
+    },
+    {
+      "s": 243.59,
+      "e": 246.89,
+      "t": "here. Wow. Okay. Let's get a ticket and line",
+      "r": "这里。哇。好的。让我们买票和排队吧"
+    },
+    {
+      "s": 246.89,
+      "e": 248.99,
+      "t": "up.",
+      "r": "向上。"
+    },
+    {
+      "s": 282.99,
+      "e": 287.09,
+      "t": "Okay. So let's wait. He said 30 minute wait here.",
+      "r": "好的。所以让我们等等吧。他说在这里等30分钟。"
+    },
+    {
+      "s": 324.19,
+      "e": 326.69,
+      "t": "Okay.",
+      "r": "好的。"
+    },
+    {
+      "s": 329.49,
+      "e": 332.69,
+      "t": "We're going to get Sichuan spicy. She's so friendly. And look, we just got the",
+      "r": "我们要吃四川辣的。她是如此友好。看，我们刚刚得到了"
+    },
+    {
+      "s": 332.69,
+      "e": 335.89,
+      "t": "menu here. You got to order before because it's busy. It's like",
+      "r": "菜单在这里。你必须提前订购，因为它很忙。就像"
+    },
+    {
+      "s": 335.89,
+      "e": 340.29,
+      "t": "It's literally 1:00 in the morning now. And it's still busy with people eating",
+      "r": "现在实际上是凌晨 1:00。而且仍然忙着人们吃饭"
+    },
+    {
+      "s": 340.29,
+      "e": 344.29,
+      "t": "hot pot with a 30 minute wait.",
+      "r": "火锅等了30分钟。"
+    },
+    {
+      "s": 355.89,
+      "e": 359.09,
+      "t": "So we're seeing a good variety in this video of people and the reasons why they",
+      "r": "所以我们在这段视频中看到了各种各样的人以及他们这样做的原因"
+    },
+    {
+      "s": 359.09,
+      "e": 362.69,
+      "t": "come out so late to eat. Here we are at the time.",
+      "r": "这么晚才出来吃饭。我们现在就在这里。"
+    },
+    {
+      "s": 362.69,
+      "e": 367.1,
+      "t": "Been waiting half an hour for this. Oh my god, look how busy.",
+      "r": "就为了这个等了半个小时天哪，看看多忙。"
+    },
+    {
+      "s": 367.1,
+      "e": 373.3,
+      "t": "Oh, so busy. Okay, ha.",
+      "r": "噢，太忙了。好吧，哈。"
+    },
+    {
+      "s": 376.39,
+      "e": 379,
+      "t": "Okay. Oh, he just said, are you sure you want",
+      "r": "好的。哦，他只是说，你确定要吗？"
+    },
+    {
+      "s": 379,
+      "e": 383.3,
+      "t": "to order Sichuan spice? Cuz it's super spicy.",
+      "r": "订购四川香料？因为超级辣。"
+    },
+    {
+      "s": 391.5,
+      "e": 396.1,
+      "t": "Oh, she's going to help me make our dip. Yifan, Yifan.",
+      "r": "哦，她会帮我泡的。一帆，一帆。"
+    },
+    {
+      "s": 396.1,
+      "e": 402.1,
+      "t": "Yifan. Oh.",
+      "r": "一凡。哦。"
+    },
+    {
+      "s": 402.3,
+      "e": 405.39,
+      "t": "Suanli. Oh, she's going to make the dip here.",
+      "r": "算力。哦，她要在这里泡一泡。"
+    },
+    {
+      "s": 405.39,
+      "e": 409.39,
+      "t": "Oh, so this is garlic. Oh.",
+      "r": "哦，原来这是大蒜。哦。"
+    },
+    {
+      "s": 409.39,
+      "e": 416.1,
+      "t": "Coriander and green onion. Okay. And some chili.",
+      "r": "香菜和葱。好的。还有一些辣椒。"
+    },
+    {
+      "s": 417.3,
+      "e": 423.39,
+      "t": "Chili, lajiao mian. Spicy chili. Oh, and then you mix it with the oil.",
+      "r": "辣椒，辣椒面。辣辣椒。哦，然后你把它和油混合。"
+    },
+    {
+      "s": 424.8,
+      "e": 431.8,
+      "t": "Sesame oil. She says you got to add more.",
+      "r": "香油。她说你必须添加更多。"
+    },
+    {
+      "s": 432.1,
+      "e": 435.39,
+      "t": "Okay. Oyster sauce.",
+      "r": "好的。蚝油。"
+    },
+    {
+      "s": 438.1,
+      "e": 440.89,
+      "t": "Her signature dip.",
+      "r": "她的标志性下降。"
+    },
+    {
+      "s": 443.89,
+      "e": 446.5,
+      "t": "That's the vinegar. I want less cuz then it'll be",
+      "r": "这就是醋。我想要更少，因为那样就会"
+    },
+    {
+      "s": 446.5,
+      "e": 450.1,
+      "t": "less less spicy. I want spicy.",
+      "r": "少点少辣。我要辣的。"
+    },
+    {
+      "s": 458,
+      "e": 461.69,
+      "t": "Oh, there it is. That's the Sichuan.",
+      "r": "哦，就在那里。这就是四川。"
+    },
+    {
+      "s": 466,
+      "e": 473.39,
+      "t": "Oh, there's the beef. Oh. Oh, that's the coriander beef.",
+      "r": "哦，牛肉来了。哦。哦，这是香菜牛肉。"
+    },
+    {
+      "s": 473.6,
+      "e": 476.5,
+      "t": "So all the dishes are here.",
+      "r": "所以所有的菜品都在这里了。"
+    },
+    {
+      "s": 484.69,
+      "e": 487.8,
+      "t": "This is the public chopstick cuz you want it when",
+      "r": "这是公共筷子，因为你想要它的时候"
+    },
+    {
+      "s": 487.8,
+      "e": 491.3,
+      "t": "you're cooking it with raw meat, you don't want to",
+      "r": "你用生肉来煮，你不想"
+    },
+    {
+      "s": 491.4,
+      "e": 493.3,
+      "t": "Cuz when you're cooking with raw meat, you don't want to use the same",
+      "r": "因为当你用生肉烹饪时，你不想使用同样的东西"
+    },
+    {
+      "s": 493.3,
+      "e": 499.5,
+      "t": "chopsticks. Put it in.",
+      "r": "筷子。把它放进去。"
+    },
+    {
+      "s": 501.2,
+      "e": 504.4,
+      "t": "Oh, just for 1 minute. Okay.",
+      "r": "哦，就1分钟。好的。"
+    },
+    {
+      "s": 517.8,
+      "e": 520.5,
+      "t": "Oh, rabbit head.",
+      "r": "哦，兔子头。"
+    },
+    {
+      "s": 525.3,
+      "e": 527.8,
+      "t": "Look at this. The gentleman gifted it to me.",
+      "r": "看看这个。这位先生把它送给了我。"
+    },
+    {
+      "s": 527.8,
+      "e": 532.8,
+      "t": "Oh, this is a spicy numbing Sichuan rabbit head.",
+      "r": "哦，这是麻辣麻麻的四川兔头。"
+    },
+    {
+      "s": 534,
+      "e": 538.1,
+      "t": "Oh my god. Yeah.",
+      "r": "我的天啊。是的。"
+    },
+    {
+      "s": 538.1,
+      "e": 540.8,
+      "t": "Spicy and numbing.",
+      "r": "又辣又麻。"
+    },
+    {
+      "s": 542.9,
+      "e": 548.1,
+      "t": "Then if it's not spicy enough, they'll make it spicier.",
+      "r": "如果不够辣，他们就会加辣。"
+    },
+    {
+      "s": 550.1,
+      "e": 555.4,
+      "t": "Kind of spicy, but in a good way. It's not burning yet.",
+      "r": "有点辣，但味道很好。它还没有燃烧。"
+    },
+    {
+      "s": 560.5,
+      "e": 563.2,
+      "t": "More chili.",
+      "r": "再来点辣椒。"
+    },
+    {
+      "s": 564.9,
+      "e": 567.5,
+      "t": "Oh my god.",
+      "r": "我的天啊。"
+    },
+    {
+      "s": 569.9,
+      "e": 573.5,
+      "t": "Okay. Best day of the year for me. Eating Sichuan hot pot again like good",
+      "r": "好的。对我来说一年中最好的一天。又吃四川火锅就好了"
+    },
+    {
+      "s": 573.5,
+      "e": 576,
+      "t": "old days.",
+      "r": "旧时光。"
+    },
+    {
+      "s": 577.8,
+      "e": 581.1,
+      "t": "Wow, it's like uh $25",
+      "r": "哇，好像是 25 美元"
+    },
+    {
+      "s": 581.1,
+      "e": 587.2,
+      "t": "for a big hot pot. That was amazing. Look at this place.",
+      "r": "为了一个大火锅。太棒了。看看这个地方。"
+    },
+    {
+      "s": 587.2,
+      "e": 591.5,
+      "t": "So busy. Wow, and there's still a lineup even",
+      "r": "太忙了。哇，居然还有阵容"
+    },
+    {
+      "s": 591.5,
+      "e": 595.1,
+      "t": "busier as the night goes on.",
+      "r": "夜越深就越忙碌。"
+    },
+    {
+      "s": 599.7,
+      "e": 603.1,
+      "t": "And now we're going deeper and deeper into Sichuan street food. You won't",
+      "r": "现在我们越来越深入地了解四川街头小吃。你不会"
+    },
+    {
+      "s": 603.1,
+      "e": 607.6,
+      "t": "believe the foods that we find next. The next stop I really want to try at 3:00",
+      "r": "相信我们接下来会发现的食物。下一站我很想尝试3:00"
+    },
+    {
+      "s": 607.6,
+      "e": 612.3,
+      "t": "in the morning is this joint right behind me here. The pig trotter braised",
+      "r": "早上这个关节就在我身后。红烧猪蹄"
+    },
+    {
+      "s": 612.3,
+      "e": 616.5,
+      "t": "pork trotter gravy. I think it's served with rice. You can also get noodles. And",
+      "r": "猪蹄肉汁。我认为它是配米饭的。你也可以买面条。和"
+    },
+    {
+      "s": 616.5,
+      "e": 620.8,
+      "t": "it's like 3:00 in the morning. Wow, look at this joint.",
+      "r": "就像凌晨 3:00 一样。哇，看看这个联合。"
+    },
+    {
+      "s": 671.8,
+      "e": 674.9,
+      "t": "Oh, it's all for the party.",
+      "r": "噢，一切都是为了聚会。"
+    },
+    {
+      "s": 682.7,
+      "e": 685.5,
+      "t": "There it is.",
+      "r": "就在那里。"
+    },
+    {
+      "s": 694,
+      "e": 696.7,
+      "t": "Okay.",
+      "r": "好的。"
+    },
+    {
+      "s": 699,
+      "e": 701.8,
+      "t": "It's a braised pork gravy. And here's the",
+      "r": "这是红烧肉汁。这是"
+    },
+    {
+      "s": 701.8,
+      "e": 707.5,
+      "t": "in the version, which is in a clear broth.",
+      "r": "在版本中，它是在清汤中。"
+    },
+    {
+      "s": 726.2,
+      "e": 730.4,
+      "t": "Oh, and there's noodles, too. It's a non-stop",
+      "r": "哦，还有面条。这是一个不停歇的"
+    },
+    {
+      "s": 731.5,
+      "e": 733.9,
+      "t": "Oh god.",
+      "r": "天啊。"
+    },
+    {
+      "s": 736.8,
+      "e": 740.1,
+      "t": "Oh my god. Oh, and it comes with the",
+      "r": "我的天啊。哦，它还附带"
+    },
+    {
+      "s": 740.1,
+      "e": 745.6,
+      "t": "the braised pork gravy. Insane.",
+      "r": "红烧肉汁。疯狂的。"
+    },
+    {
+      "s": 750,
+      "e": 753.8,
+      "t": "Okay. Oh, and there's the station here.",
+      "r": "好的。哦，这里还有车站。"
+    },
+    {
+      "s": 753.8,
+      "e": 758.9,
+      "t": "With the Oh, we're going to have to get some.",
+      "r": "有了“哦”，我们就得买一些。"
+    },
+    {
+      "s": 761.4,
+      "e": 769.1,
+      "t": "This is This is Oh, that's the stinky fish",
+      "r": "这是这是哦，那是臭鱼"
+    },
+    {
+      "s": 771.3,
+      "e": 774.1,
+      "t": "Okay. Let's get some of that stinky fish So,",
+      "r": "好的。我们去买一些臭鱼吧"
+    },
+    {
+      "s": 774.1,
+      "e": 779.3,
+      "t": "most of the people here are drinking. They come from the bar",
+      "r": "这里的大多数人都在喝酒。他们来自酒吧"
+    },
+    {
+      "s": 779.3,
+      "e": 781.5,
+      "t": "Yeah. So, they come from the bar after",
+      "r": "是的。所以，他们从酒吧出来后"
+    },
+    {
+      "s": 781.5,
+      "e": 785.9,
+      "t": "drinking and they get some of this beautiful selection of You can get all",
+      "r": "喝酒，他们会得到一些美丽的选择，你可以得到所有"
+    },
+    {
+      "s": 785.9,
+      "e": 789.1,
+      "t": "of these Thai dishes.",
+      "r": "这些泰国菜。"
+    },
+    {
+      "s": 791.6,
+      "e": 796.7,
+      "t": "Okay. Cold style and then they're stir-fried.",
+      "r": "好的。冷式然后炒。"
+    },
+    {
+      "s": 796.9,
+      "e": 801.1,
+      "t": "Okay. Let's go. Nothing can prepare you for how delicious the sweet spicy soy",
+      "r": "好的。我们走吧。没有什么能让你准备好甜辣酱油的美味"
+    },
+    {
+      "s": 801.1,
+      "e": 804.7,
+      "t": "sauce is on these pork feet as well as their spicy fragrant noodles. But",
+      "r": "这些猪脚和辣香面条上都有酱汁。但"
+    },
+    {
+      "s": 804.7,
+      "e": 808.6,
+      "t": "perhaps even better than this, I only discovered after eating everything. And",
+      "r": "也许比这更好，我是在吃完所有东西后才发现的。和"
+    },
+    {
+      "s": 808.6,
+      "e": 811.9,
+      "t": "I really want to try a from one of these steamers here.",
+      "r": "我真的很想尝试一下这里的其中一个蒸笼。"
+    },
+    {
+      "s": 811.9,
+      "e": 816.3,
+      "t": "Oh, it's a There it is. Oh, look at that.",
+      "r": "哦，它就在那里。哦，看看那个。"
+    },
+    {
+      "s": 819.1,
+      "e": 823.8,
+      "t": "Oh my god. There we go. I had to try one of these",
+      "r": "我的天啊。我们开始吧。我不得不尝试其中之一"
+    },
+    {
+      "s": 823.8,
+      "e": 828.2,
+      "t": "before leaving because that just looks too delicious. I didn't see that when I",
+      "r": "离开之前因为那看起来太美味了。当我"
+    },
+    {
+      "s": 828.2,
+      "e": 832.9,
+      "t": "first walked in. This is the classic steamed Sichuan dish. Slices of beef in",
+      "r": "首先走进去。这是经典的川菜蒸菜。将牛肉片放入"
+    },
+    {
+      "s": 832.9,
+      "e": 836.5,
+      "t": "there. They also have the pork version in some places. This is the beef version",
+      "r": "那里。有些地方还有猪肉版本。这是牛肉版"
+    },
+    {
+      "s": 836.5,
+      "e": 841.2,
+      "t": "with rice. Like you can see the grains of rice meal in there. Sometimes there's",
+      "r": "配米饭。就像你可以看到里面的米粒一样。有时有"
+    },
+    {
+      "s": 841.2,
+      "e": 845.6,
+      "t": "pumpkin. This one doesn't look like it. It's loaded with spices.",
+      "r": "南瓜。这个看起来不像啊里面装满了香料。"
+    },
+    {
+      "s": 866,
+      "e": 869.1,
+      "t": "It's definitely super numbing.",
+      "r": "这绝对是超级麻木。"
+    },
+    {
+      "s": 873.6,
+      "e": 877.2,
+      "t": "That was fantastic. 3 in the morning, pork feet. Let's keep going for",
+      "r": "那太棒了。凌晨3点，猪脚。让我们继续前行"
+    },
+    {
+      "s": 877.2,
+      "e": 881.4,
+      "t": "more. Bye-bye. Next up, it's 4 a.m. and I",
+      "r": "更多的。再见。接下来，凌晨 4 点，我"
+    },
+    {
+      "s": 881.4,
+      "e": 885.3,
+      "t": "found a cluster of street stalls selling a variety of Sichuan street foods, but",
+      "r": "发现了一堆路边小摊，出售各种四川街头小吃，但是"
+    },
+    {
+      "s": 885.3,
+      "e": 888.7,
+      "t": "one stall in particular really stuck out to me.",
+      "r": "其中有一个摊位特别吸引我。"
+    },
+    {
+      "s": 888.7,
+      "e": 894.1,
+      "t": "This one right here, they've got rice fried rice.",
+      "r": "就在这里，他们有炒饭。"
+    },
+    {
+      "s": 894.1,
+      "e": 897,
+      "t": "I think I'm going to get this.",
+      "r": "我想我会得到这个。"
+    },
+    {
+      "s": 916.8,
+      "e": 920.9,
+      "t": "Okay, so I just ordered twice cooked pork, stir-fried",
+      "r": "好吧，所以我就点了回锅肉，炒"
+    },
+    {
+      "s": 920.9,
+      "e": 924.7,
+      "t": "and oh, and here's the rice noodle.",
+      "r": "哦，这是米粉。"
+    },
+    {
+      "s": 924.7,
+      "e": 930.4,
+      "t": "Oh, and here it goes in right now. So it starts out with a fried pork belly",
+      "r": "哦，现在就到这里了。所以它从炸五花肉开始"
+    },
+    {
+      "s": 930.4,
+      "e": 934.8,
+      "t": "going in the wok. Wow. This is a classic Sichuan dish.",
+      "r": "去锅里。哇。这是一道经典的川菜。"
+    },
+    {
+      "s": 934.8,
+      "e": 937.4,
+      "t": "And the rice noodles are just coming out right here.",
+      "r": "米粉就在这里刚出来。"
+    },
+    {
+      "s": 937.4,
+      "e": 940.3,
+      "t": "And then you can choose any of the ingredients you want here. And let see",
+      "r": "然后你可以在这里选择你想要的任何成分。让我们看看"
+    },
+    {
+      "s": 940.3,
+      "e": 943,
+      "t": "what they put in.",
+      "r": "他们投入了什么。"
+    },
+    {
+      "s": 946.2,
+      "e": 952.5,
+      "t": "Oh, just draining the fat there. And this is the soul of Sichuan going",
+      "r": "哦，只是排出那里的脂肪。这就是四川的灵魂"
+    },
+    {
+      "s": 952.5,
+      "e": 954.7,
+      "t": "in.",
+      "r": "在。"
+    },
+    {
+      "s": 964.1,
+      "e": 967.9,
+      "t": "There's the So she just asked me if I like spicy.",
+      "r": "所以她就问我喜不喜欢吃辣。"
+    },
+    {
+      "s": 967.9,
+      "e": 971.1,
+      "t": "And here comes the other ingredients.",
+      "r": "其他成分也来了。"
+    },
+    {
+      "s": 976.2,
+      "e": 982.4,
+      "t": "Oh, and the rice noodles. That is a classic there, but here with",
+      "r": "哦，还有米粉。那是那里的经典，但在这里"
+    },
+    {
+      "s": 982.4,
+      "e": 983.9,
+      "t": "the rice noodles. Shaomila.",
+      "r": "米粉。少米拉。"
+    },
+    {
+      "s": 983.9,
+      "e": 988.5,
+      "t": "Shaomila. Oh, here's the super spicy Shaomila chilies.",
+      "r": "少米拉。哦，这是超辣的绍米拉辣椒。"
+    },
+    {
+      "s": 991.3,
+      "e": 997,
+      "t": "That is amazing. Oh,",
+      "r": "这真是太棒了。哦，"
+    },
+    {
+      "s": 1001,
+      "e": 1005.9,
+      "t": "That is beautiful. So we got some salt, MSG going in there.",
+      "r": "那是美丽的。所以我们放了一些盐、味精进去。"
+    },
+    {
+      "s": 1015.6,
+      "e": 1022.2,
+      "t": "Oh my god, that is absolutely beautiful. Oh my god, look at that. And there it",
+      "r": "天啊，那真是太美了。天哪，看看那个。就在那里"
+    },
+    {
+      "s": 1022.2,
+      "e": 1027.2,
+      "t": "is. Oh my god. And there it is.",
+      "r": "是。我的天啊。就是这样。"
+    },
+    {
+      "s": 1027.2,
+      "e": 1031.1,
+      "t": "Street noodles at 3:00 in the morning.",
+      "r": "凌晨3:00的街边面条。"
+    },
+    {
+      "s": 1034.6,
+      "e": 1040.1,
+      "t": "Oh my god. Wow.",
+      "r": "我的天啊。哇。"
+    },
+    {
+      "s": 1043.3,
+      "e": 1049.2,
+      "t": "Oh my god. Tastes like a spicy, smoky bacon noodle. And you can see all these",
+      "r": "我的天啊。尝起来像辛辣的烟熏培根面条。你可以看到所有这些"
+    },
+    {
+      "s": 1049.2,
+      "e": 1052.3,
+      "t": "stalls here. Quite a few people hanging out, eating",
+      "r": "在这里摆摊。不少人闲逛、吃饭"
+    },
+    {
+      "s": 1052.3,
+      "e": 1057.2,
+      "t": "late night street food. We got the noodles, we got the kebab, the",
+      "r": "深夜街头小吃。我们吃了面条，我们吃了烤肉串，"
+    },
+    {
+      "s": 1057.2,
+      "e": 1061,
+      "t": "different varieties of late night snacks.",
+      "r": "不同品种的夜宵。"
+    },
+    {
+      "s": 1068.6,
+      "e": 1073.2,
+      "t": "Now it's almost time for breakfast, but first, one more hidden gem street stall.",
+      "r": "现在快到吃早餐的时间了，但首先，还有一个隐藏的宝石街边小摊。"
+    },
+    {
+      "s": 1073.2,
+      "e": 1076.3,
+      "t": "And this one might actually be my overall favorite from the night. And",
+      "r": "这实际上可能是我当晚最喜欢的。和"
+    },
+    {
+      "s": 1076.3,
+      "e": 1079.8,
+      "t": "look who we found up here. I'm really excited. I think these are wontons, and",
+      "r": "看看我们在这里找到了谁。我真的很兴奋。我认为这些是馄饨"
+    },
+    {
+      "s": 1079.8,
+      "e": 1083.6,
+      "t": "I want to see whether these wontons are better than Hong Kong style. This is",
+      "r": "我想看看这些馄饨是否比港式馄饨更好。这是"
+    },
+    {
+      "s": 1083.6,
+      "e": 1086.5,
+      "t": "Sichuan style wontons. Not many people know there's actually",
+      "r": "川味馄饨。没有多少人知道实际上有"
+    },
+    {
+      "s": 1086.5,
+      "e": 1089.3,
+      "t": "wontons in Sichuan.",
+      "r": "四川的馄饨。"
+    },
+    {
+      "s": 1094.7,
+      "e": 1099.2,
+      "t": "Oh, and here's the Tai",
+      "r": "哦，这是泰"
+    },
+    {
+      "s": 1102,
+      "e": 1106,
+      "t": "Oh, they just into the cauldron there. Okay.",
+      "r": "哦，他们刚刚进入大锅那里。好的。"
+    },
+    {
+      "s": 1106,
+      "e": 1111.8,
+      "t": "So we're going to get the number one street late night food of Sichuan",
+      "r": "所以我们要去吃四川第一街深夜小吃"
+    },
+    {
+      "s": 1111.8,
+      "e": 1117,
+      "t": "wontons and I'm super curious to see if these are better than Hong Kong style.",
+      "r": "馄饨，我很好奇这些是否比港式馄饨更好。"
+    },
+    {
+      "s": 1122.1,
+      "e": 1125.1,
+      "t": "Oh, that's pork lard.",
+      "r": "哦，那是猪油。"
+    },
+    {
+      "s": 1131.5,
+      "e": 1136.7,
+      "t": "There's MSG, there's Sichuan peppercorn. Oh, and that's",
+      "r": "有味精，有花椒。哦，那是"
+    },
+    {
+      "s": 1140,
+      "e": 1142.3,
+      "t": "So we've just added in garlic and there's",
+      "r": "所以我们刚刚添加了大蒜"
+    },
+    {
+      "s": 1142.3,
+      "e": 1146.2,
+      "t": "which is red fresh chilies.",
+      "r": "这是红色的新鲜辣椒。"
+    },
+    {
+      "s": 1146.3,
+      "e": 1148.9,
+      "t": "Pork broth.",
+      "r": "猪肉汤。"
+    },
+    {
+      "s": 1158.3,
+      "e": 1161.1,
+      "t": "There's all different noodles.",
+      "r": "这里有各种不同的面条。"
+    },
+    {
+      "s": 1191.8,
+      "e": 1195.4,
+      "t": "So it's very safe. She says yes and that's true.",
+      "r": "所以非常安全。她说是的，那是真的。"
+    },
+    {
+      "s": 1204,
+      "e": 1207.2,
+      "t": "I love it here. It's so good. Oh, there's my",
+      "r": "我喜欢这里。太好了。哦，这是我的"
+    },
+    {
+      "s": 1207.2,
+      "e": 1210.8,
+      "t": "That's my wontons. Going into the bowl.",
+      "r": "这就是我的馄饨。快要进碗里了。"
+    },
+    {
+      "s": 1210.8,
+      "e": 1215.2,
+      "t": "Oh my god, look at that. Street wontons, 3:00 in the morning.",
+      "r": "天哪，看看那个。街头馄饨，凌晨3:00。"
+    },
+    {
+      "s": 1215.2,
+      "e": 1222.2,
+      "t": "They open at 11:00. They close at 7:00. That is unreal. Look at the color. Just",
+      "r": "他们在 11:00 开门。他们在 7:00 关门。那是不真实的。看颜色。只是"
+    },
+    {
+      "s": 1222.2,
+      "e": 1227.81,
+      "t": "take it off. Mm.",
+      "r": "把它脱下来。毫米。"
+    },
+    {
+      "s": 1227.81,
+      "e": 1232.2,
+      "t": "Oh my God. Wow.",
+      "r": "我的天啊。哇。"
+    },
+    {
+      "s": 1232.2,
+      "e": 1236.61,
+      "t": "That is without a doubt for me 100 times better than a Hong Kong",
+      "r": "这对我来说毫无疑问比香港好100倍"
+    },
+    {
+      "s": 1236.61,
+      "e": 1242.51,
+      "t": "wonton. The broth itself is just upgraded to the max with spicy chili",
+      "r": "馄饨。肉汤本身刚刚升级到最大，加入了辣辣椒"
+    },
+    {
+      "s": 1242.51,
+      "e": 1245.61,
+      "t": "aroma. Look at that. They're plump. Definitely though quite a bit of pork",
+      "r": "香气。看看那个。他们很丰满。当然，虽然有相当多的猪肉"
+    },
+    {
+      "s": 1245.61,
+      "e": 1248.61,
+      "t": "fat in there, but that's why it's delicious. The pork fat and the chili",
+      "r": "里面有脂肪，但这就是它美味的原因。猪油和辣椒"
+    },
+    {
+      "s": 1248.61,
+      "e": 1253.4,
+      "t": "oil, the nuttiness from the sesame burst in your mouth.",
+      "r": "油，芝麻的坚果味在你的嘴里爆开。"
+    },
+    {
+      "s": 1255.11,
+      "e": 1259.61,
+      "t": "Wow. $2 and you get the best wontons of your life.",
+      "r": "哇。 2 美元，你就能吃到一生中最好吃的馄饨。"
+    },
+    {
+      "s": 1273.7,
+      "e": 1277.7,
+      "t": "They're just explaining to me that most people here are these wholesale seafood",
+      "r": "他们只是向我解释说这里的大多数人都是批发海鲜的"
+    },
+    {
+      "s": 1277.7,
+      "e": 1282.31,
+      "t": "and look, vegetable sellers. This is all like a midnight vegetable market and",
+      "r": "瞧，菜贩们。这一切就像一个午夜菜市场"
+    },
+    {
+      "s": 1282.31,
+      "e": 1286.81,
+      "t": "seafood market. They come here to eat all night. They're open from 11 until 7",
+      "r": "海鲜市场。他们来这里吃一整晚。他们的营业时间是 11 点到 7 点"
+    },
+    {
+      "s": 1286.81,
+      "e": 1289.9,
+      "t": "and those are without a doubt some of the best wontons ever. And now the sun",
+      "r": "毫无疑问，这些都是有史以来最好的馄饨之一。现在太阳"
+    },
+    {
+      "s": 1289.9,
+      "e": 1294.01,
+      "t": "is rising and before a massive spicy Sichuan lunch with some local people",
+      "r": "正在升起，然后与一些当地人一起享用丰盛的辛辣四川午餐"
+    },
+    {
+      "s": 1294.01,
+      "e": 1297.31,
+      "t": "invite me to their table, we're going to go try perhaps the best noodle of",
+      "r": "邀请我去他们的餐桌，我们要去尝试也许是最好的面条"
+    },
+    {
+      "s": 1297.31,
+      "e": 1301.2,
+      "t": "Sichuan. And it is breakfast time now and look at this. We are going to be",
+      "r": "四川.现在是早餐时间了，看看这个。我们将会成为"
+    },
+    {
+      "s": 1301.2,
+      "e": 1306.51,
+      "t": "having a breakfast noodle right deep in the streets of Sichuan Chengdu. We're",
+      "r": "在四川成都的街头深处吃早餐面。是"
+    },
+    {
+      "s": 1306.51,
+      "e": 1311.01,
+      "t": "going to be having I think an amazing zajiang ground pork noodle. But let's",
+      "r": "我想吃一顿很棒的杂酱猪肉粉。但让我们"
+    },
+    {
+      "s": 1311.01,
+      "e": 1314.51,
+      "t": "see what else they got here. Oh, it's busy.",
+      "r": "看看他们还得到了什么。噢，很忙。"
+    },
+    {
+      "s": 1314.51,
+      "e": 1318.2,
+      "t": "Look at this. Super busy in the morning.",
+      "r": "看看这个。早上超级忙。"
+    },
+    {
+      "s": 1336.9,
+      "e": 1342.11,
+      "t": "Okay. Just like $2 for a big bowl of noodles.",
+      "r": "好的。相当于2块钱一大碗面条。"
+    },
+    {
+      "s": 1345.01,
+      "e": 1350.51,
+      "t": "We got soy, we got MSG, chicken essence. Oh.",
+      "r": "我们有大豆，我们有味精，鸡精。哦。"
+    },
+    {
+      "s": 1352.01,
+      "e": 1354.51,
+      "t": "I don't want any garlic.",
+      "r": "我不要大蒜。"
+    },
+    {
+      "s": 1363.41,
+      "e": 1365.41,
+      "t": "Get",
+      "r": "得到"
+    },
+    {
+      "s": 1372.21,
+      "e": 1375.61,
+      "t": "Amazing. Look at this guys. Got the ultimate.",
+      "r": "惊人的。看看这些家伙。得到了终极。"
+    },
+    {
+      "s": 1375.61,
+      "e": 1382.71,
+      "t": "We're getting blade sheared noodles. Blade sheared noodles.",
+      "r": "我们要的是刀片剪面条。刀片剪面条。"
+    },
+    {
+      "s": 1387.01,
+      "e": 1391.21,
+      "t": "There it is. On top of the chili oil, you got to mix that. So look at all the",
+      "r": "就在那里。在辣椒油上，你必须将其混合。所以看看所有"
+    },
+    {
+      "s": 1391.21,
+      "e": 1397.11,
+      "t": "toppings. We got beef noodle. We got pork rib. We got intestine.",
+      "r": "配料。我们点了牛肉面。我们点了排骨。我们得到了肠子。"
+    },
+    {
+      "s": 1397.91,
+      "e": 1403.01,
+      "t": "Dry chili with fresh chili. We got chicken gizzard. We got the",
+      "r": "干辣椒配鲜辣椒。我们有鸡胗。我们得到了"
+    },
+    {
+      "s": 1407.41,
+      "e": 1410.51,
+      "t": "Oh, that's chicken gizzard.",
+      "r": "哦，那是鸡胗。"
+    },
+    {
+      "s": 1417.21,
+      "e": 1420.81,
+      "t": "Look at all the noodles here. The chili oil on the base of all of them",
+      "r": "看看这里所有的面条。所有这些的基础上都是辣椒油"
+    },
+    {
+      "s": 1420.81,
+      "e": 1424.21,
+      "t": "is the sauce. Look at the color there. That's beef noodle soup. My mouth is",
+      "r": "是酱汁。看看那里的颜色。这就是牛肉汤面。我的嘴是"
+    },
+    {
+      "s": 1424.21,
+      "e": 1426.61,
+      "t": "watering.",
+      "r": "浇水。"
+    },
+    {
+      "s": 1429.21,
+      "e": 1433.41,
+      "t": "And look at this dumplings.",
+      "r": "看看这个饺子。"
+    },
+    {
+      "s": 1437.71,
+      "e": 1440.21,
+      "t": "Oh, that's the",
+      "r": "哦，就是那个"
+    },
+    {
+      "s": 1453.71,
+      "e": 1459.11,
+      "t": "Got the blade sheared noodles. That is insane.",
+      "r": "得到了刀片剪面条。那太疯狂了。"
+    },
+    {
+      "s": 1459.11,
+      "e": 1461.81,
+      "t": "Look at that. Look at the chili on the bottom there. This is the meaning of",
+      "r": "看看那个。看看底部的辣椒。这就是意义"
+    },
+    {
+      "s": 1461.81,
+      "e": 1465.91,
+      "t": "life right here. This is kind of like This is",
+      "r": "生活就在这里。这有点像这是"
+    },
+    {
+      "s": 1465.91,
+      "e": 1469.91,
+      "t": "This is Sichuan, the land of probably the best noodles in the world. You've",
+      "r": "这就是四川，可能是世界上最好的面条之乡。你已经"
+    },
+    {
+      "s": 1469.91,
+      "e": 1473.31,
+      "t": "got to mix that up, get it extra coated, get those noodles extra coated. Look at",
+      "r": "必须把它混合起来，加一层涂层，给那些面条加一层涂层。看看"
+    },
+    {
+      "s": 1473.31,
+      "e": 1477.11,
+      "t": "that. There's the soy, there's sesame, there's Sichuan peppercorn. Oh my god.",
+      "r": "那。有大豆，有芝麻，还有花椒。我的天啊。"
+    },
+    {
+      "s": 1477.11,
+      "e": 1480.51,
+      "t": "Blade seared noodles. Oh, look at that. They're just coated in",
+      "r": "刀片烧面条。哦，看看那个。它们只是被涂上一层"
+    },
+    {
+      "s": 1480.51,
+      "e": 1487.11,
+      "t": "the ground pork gravy, the sesame, the spicy Sichuan chili, all the peppercorn.",
+      "r": "肉汁，芝麻，辣四川辣椒，所有的花椒。"
+    },
+    {
+      "s": 1490.11,
+      "e": 1494.41,
+      "t": "They called aromatic here in Sichuan, and that really is an amazing way to",
+      "r": "在四川这里他们称之为芳香，这确实是一种神奇的方式"
+    },
+    {
+      "s": 1494.41,
+      "e": 1498.01,
+      "t": "describe the flavor. It's really just",
+      "r": "描述味道。这真的只是"
+    },
+    {
+      "s": 1498.01,
+      "e": 1503.31,
+      "t": "the aroma of the chili is there, but not as much of the spice. It's",
+      "r": "辣椒的香味是有的，但没有那么辛辣。它是"
+    },
+    {
+      "s": 1503.31,
+      "e": 1509.01,
+      "t": "absolutely amazing. See you.",
+      "r": "绝对令人惊叹。再见。"
+    },
+    {
+      "s": 1509.21,
+      "e": 1513.11,
+      "t": "And last up, we're going for a massive Sichuan lunch where I got invited to eat",
+      "r": "最后，我们要去吃一顿丰盛的四川午餐，我被邀请去吃"
+    },
+    {
+      "s": 1513.11,
+      "e": 1516.71,
+      "t": "with a couple of locals. This gets really good. Okay, and next up is",
+      "r": "和几个当地人。这真的很好。好的，接下来是"
+    },
+    {
+      "s": 1516.71,
+      "e": 1519.81,
+      "t": "probably going to be one of the best meals of the whole video here. We're",
+      "r": "可能会是整个视频中最好的一餐。是"
+    },
+    {
+      "s": 1519.81,
+      "e": 1523.41,
+      "t": "having lunch at a local joint. You can see people are eating outside on the",
+      "r": "在当地的一家餐馆吃午餐。你可以看到人们在外面吃饭"
+    },
+    {
+      "s": 1523.41,
+      "e": 1527.31,
+      "t": "street here. This is a Sichuan lunch. There's going to be amazing mapo tofu.",
+      "r": "这里的街道。这是一顿​​四川午餐。将会有美味的麻婆豆腐。"
+    },
+    {
+      "s": 1527.31,
+      "e": 1531.31,
+      "t": "There's going to be some amazing steam dishes and some stir fry dishes as well.",
+      "r": "将会有一些令人惊叹的蒸菜和一些炒菜。"
+    },
+    {
+      "s": 1531.31,
+      "e": 1534.01,
+      "t": "Let's go order and see.",
+      "r": "我们去下单看看吧。"
+    },
+    {
+      "s": 1546.61,
+      "e": 1550.51,
+      "t": "Oh, yundou. Oh, big broad beans, I think.",
+      "r": "哦，云豆。哦，我想是大蚕豆。"
+    },
+    {
+      "s": 1553.61,
+      "e": 1560.51,
+      "t": "Okay, so I just ordered one twice cooked pork, one mapo tofu. Oh, and here it is.",
+      "r": "好吧，我就点了一份回锅肉，一份麻婆豆腐。哦，就在这里。"
+    },
+    {
+      "s": 1565.41,
+      "e": 1569.41,
+      "t": "Oh, that's spicy intestine with potato. That's not for me. Not my favorite.",
+      "r": "哦，那是土豆辣肠。那不适合我。不是我最喜欢的。"
+    },
+    {
+      "s": 1569.41,
+      "e": 1576.31,
+      "t": "And this is the mapo tofu. Wow, so we've got spicy intestine, mapo",
+      "r": "这就是麻婆豆腐。哇，原来我们有辣肠啊，麻婆"
+    },
+    {
+      "s": 1576.31,
+      "e": 1579.51,
+      "t": "tofu, pork ball soup.",
+      "r": "豆腐，猪肉丸汤。"
+    },
+    {
+      "s": 1579.51,
+      "e": 1583.01,
+      "t": "We've got the which is what I'm going to be getting.",
+      "r": "我们已经得到了我将要得到的。"
+    },
+    {
+      "s": 1583.01,
+      "e": 1586.21,
+      "t": "Oh, this is my tofu here.",
+      "r": "哦，这是我的豆腐。"
+    },
+    {
+      "s": 1592.01,
+      "e": 1596.71,
+      "t": "Wow, look at that. And my tofu just arrived.",
+      "r": "哇，看看那个。我的豆腐刚到。"
+    },
+    {
+      "s": 1609.51,
+      "e": 1612.51,
+      "t": "Wow, 30 years.",
+      "r": "哇，30年了。"
+    },
+    {
+      "s": 1615.41,
+      "e": 1619.01,
+      "t": "This is going to be one of the best bites of the year. I can already tell.",
+      "r": "这将是今年最好吃的美食之一。我已经知道了。"
+    },
+    {
+      "s": 1619.01,
+      "e": 1622.91,
+      "t": "Mapo tofu with rice that is worth moving to Sichuan for.",
+      "r": "值得搬到四川吃的麻婆豆腐饭。"
+    },
+    {
+      "s": 1622.91,
+      "e": 1626.51,
+      "t": "I think I will be moving back here just for that.",
+      "r": "我想我会为此搬回这里。"
+    },
+    {
+      "s": 1627.41,
+      "e": 1632.41,
+      "t": "Oh my god, look at this. Twice cooked pork, classic dish of",
+      "r": "天哪，看看这个。回锅肉，经典菜肴"
+    },
+    {
+      "s": 1632.41,
+      "e": 1638.41,
+      "t": "Sichuan. That is fatty pork belly and here they use green chilies.",
+      "r": "四川.那是肥五花肉，这里他们用青辣椒。"
+    },
+    {
+      "s": 1642.71,
+      "e": 1648.01,
+      "t": "Oh my god, wow. The flavor, it's like a smoky pork belly",
+      "r": "天哪，哇。 The flavor, it's like a smoky pork belly"
+    },
+    {
+      "s": 1648.01,
+      "e": 1653.91,
+      "t": "bacon upgraded with chili fermented chili aroma from the broad bean paste.",
+      "r": "培根升级了辣椒发酵豆瓣酱的辣椒香气。"
+    },
+    {
+      "s": 1653.91,
+      "e": 1657.81,
+      "t": "Like a new umami smoky pork belly with chili.",
+      "r": "像一份新鲜的鲜味烟熏猪肚配辣椒"
+    },
+    {
+      "s": 1657.81,
+      "e": 1660.51,
+      "t": "Wow. Okay, and this nice lady has just",
+      "r": "哇。 Okay, and this nice lady has just"
+    },
+    {
+      "s": 1660.51,
+      "e": 1664.51,
+      "t": "invited me to her table to bring all my dishes over.",
+      "r": "邀请我到她的餐桌旁，把我所有的菜都端过来。"
+    },
+    {
+      "s": 1664.51,
+      "e": 1667.21,
+      "t": "Oh wow, okay. So I'm just going to bring all my dishes",
+      "r": "哦，哇，好吧。 So I'm just going to bring all my dishes"
+    },
+    {
+      "s": 1667.21,
+      "e": 1672.11,
+      "t": "over and we're going to have a nice group lunch with her friends.",
+      "r": "结束了，我们要和她的朋友们一起吃一顿丰盛的午餐。"
+    },
+    {
+      "s": 1693.51,
+      "e": 1696.41,
+      "t": "There it is. Look at that. That's the",
+      "r": "就在那里。看看那个。这就是"
+    },
+    {
+      "s": 1696.41,
+      "e": 1699.41,
+      "t": "Super spicy with fresh chilies. They're not dried",
+      "r": "超级辣，配上新鲜的辣椒。它们没有晒干"
+    },
+    {
+      "s": 1699.41,
+      "e": 1701.71,
+      "t": "chilies.",
+      "r": "辣椒。"
+    },
+    {
+      "s": 1709.21,
+      "e": 1713.41,
+      "t": "Yeah, spicy with the fresh chili. 再 吃 一 下 叫 冒 汗 了。",
+      "r": "是的，加上新鲜的辣椒，很辣。再吃一下就叫冒汗了。"
+    },
+    {
+      "s": 1713.41,
+      "e": 1716.51,
+      "t": "汗 了。 出 汗 了。",
+      "r": "汗了。出汗了。"
+    },
+    {
+      "s": 1716.51,
+      "e": 1723.01,
+      "t": "但 是 要 多 吃 辣 椒， 因 为 我 们 四 川 在 盆 地， 所 以 它 比 较 潮 湿。 和 广 州 一 样。",
+      "r": "但是要多吃辣椒，因为我们四川在盆地，所以它比较潮湿。和广州一类。"
+    },
+    {
+      "s": 1723.01,
+      "e": 1724.61,
+      "t": "哦。 比 较 湿。",
+      "r": "哦。比较湿。"
+    },
+    {
+      "s": 1724.61,
+      "e": 1727.41,
+      "t": "要 吃 辣 椒、 花 椒 去 湿。 啊。",
+      "r": "要吃辣椒、花椒去湿。啊。"
+    },
+    {
+      "s": 1727.41,
+      "e": 1733.01,
+      "t": "所 以 我 们 做 菜 就 会 加 辣 椒、 加 花 椒。 是 不 是？",
+      "r": "所以我们做菜就会加辣椒、加花椒。是不是？"
+    },
+    {
+      "s": 1733.01,
+      "e": 1737.11,
+      "t": "还 有 就 是 那 个 辣 椒 还 有 丰 富 的 维 C。 哇， 所 以 it's good for health, lots of",
+      "r": "还有就是那个辣椒还有丰富的维C。哇，所以对健康有好处，很多"
+    },
+    {
+      "s": 1737.11,
+      "e": 1741.71,
+      "t": "vitamins, and it makes you younger. 辣 椒， fresh chilies of Sichuan. Thanks so much",
+      "r": "维生素，它会让你更年轻。辣椒，四川的新鲜辣椒。非常感谢"
+    },
+    {
+      "s": 1741.71,
+      "e": 1745.31,
+      "t": "for watching, guys. I think my favorite meal of the entire video was this one",
+      "r": "供大家观看。我想整个视频中我最喜欢的一餐就是这一餐"
+    },
+    {
+      "s": 1745.31,
+      "e": 1749.51,
+      "t": "here. But as you've seen in this video, from midnight until noon, there's all",
+      "r": "这里。但正如您在这段视频中看到的那样，从午夜到中午，一切都是如此"
+    },
+    {
+      "s": 1749.51,
+      "e": 1754.41,
+      "t": "different types of people eating delicious food along the way.",
+      "r": "一路上不同类型的人吃着美味的食物。"
+    }
+  ]
+}
